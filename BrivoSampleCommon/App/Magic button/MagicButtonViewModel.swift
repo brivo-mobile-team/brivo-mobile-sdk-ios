@@ -9,6 +9,7 @@ import Foundation
 import BrivoCore
 import BrivoOnAir
 import BrivoAccess
+import CoreBluetooth
 import SwiftUI
 
 @MainActor
@@ -157,6 +158,9 @@ class MagicButtonViewModel: ObservableObject {
                             self.currentStatus = "A scan is already in progress"
                         case .providerFailed(let provider, let underlyingError):
                             self.currentStatus = "The \(provider) scanner failed: \(underlyingError.localizedDescription)"
+                            self.displayErrorMessage(message: currentStatus)
+                        case .bluetoothUnavailable(let state):
+                            self.currentStatus = state == .unauthorized ? "Bluetooth access is not allowed" : "Bluetooth is not supported"
                             self.displayErrorMessage(message: currentStatus)
                         default:
                             self.currentStatus = "Unknown scanner error"

@@ -112,7 +112,7 @@ class AccessPointDetailsViewModel: ObservableObject {
 
         let cancellationSignal = CancellationSignal()
         let timer = Timer(timeInterval: 30.0, repeats: false) {[weak self] (timer) in
-            cancellationSignal.isCancelled = true
+            cancellationSignal.cancel()
             self?.unlockState = .cancelled(from: self?.unlockState.communicationState)
             self?.resetToInitialState()
             timer.invalidate()
@@ -137,7 +137,7 @@ class AccessPointDetailsViewModel: ObservableObject {
 
     @MainActor
     func cancelUnlock() {
-        activeCancellationSignal?.isCancelled = true
+        activeCancellationSignal?.cancel()
         activeUnlockTask?.cancel()
         unlockState = .cancelled(from: unlockState.communicationState)
         resetToInitialState()

@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios17.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoNetworkCore
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoNetworkCore
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import BrivoCore
 import Foundation
 import Swift
@@ -34,6 +34,7 @@ public struct HttpStatusCodes {
 @objc @_inheritsConvenienceInitializers public class BrivoOnAirResponseStatus : ObjectiveC.NSObject {
   public var statusCode: Swift.Int
   public var error: BrivoNetworkCore.BrivoOnAirError?
+  public var transportError: Foundation.URLError?
   #if compiler(>=5.3) && $NonescapableTypes
   convenience public init(statusCode: Swift.Int, error: BrivoNetworkCore.BrivoOnAirError?)
   #endif
@@ -52,17 +53,30 @@ public struct BrivoOnAirResponse {
 @objc open class BrivoHTTPSRequest : ObjectiveC.NSObject {
   public typealias CompletionType = (BrivoNetworkCore.BrivoOnAirResponse?, BrivoCore.BrivoTokens?) -> Swift.Void
   public typealias OnRefreshTokenFailureType = (BrivoCore.BrivoError?) -> Swift.Void
-  public var onRefreshTokenFailed: BrivoNetworkCore.BrivoHTTPSRequest.OnRefreshTokenFailureType?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var onRefreshTokenFailed: BrivoNetworkCore.BrivoHTTPSRequest.OnRefreshTokenFailureType? {
+    get
+    set
+  }
+  #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public init(authUrl: Swift.String? = nil, authValue: Swift.String? = nil, tokenRefresher: (any BrivoCore.TokenRefresher)? = nil, timeoutIntervalForRequest: Foundation.TimeInterval? = BrivoNetworkCoreConstants.sessionRequestTimeoutInterval)
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use performRequest(_:isolation:) instead.")
   open func performRequest(requestInfo: BrivoNetworkCore.HTTPSRequestInfo, completion: BrivoNetworkCore.BrivoHTTPSRequest.CompletionType? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  open func performRequest(_ requestInfo: BrivoNetworkCore.HTTPSRequestInfo, isolation: isolated (any _Concurrency.Actor)? = #isolation) async -> BrivoNetworkCore.ResponseWithTokens
   #endif
   public func cancel()
   open func shouldTokenBeRefreshed(responseStatus: BrivoNetworkCore.BrivoOnAirResponseStatus, requestURL: Swift.String) -> Swift.Bool
   #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use refreshToken(_:isolation:) instead.")
   public func refreshToken(tokens: BrivoCore.BrivoTokens?, onRefreshTokenSuccessfully: ((BrivoCore.BrivoTokens?) -> Swift.Void)?, onRefreshTokenFailed: BrivoNetworkCore.BrivoHTTPSRequest.OnRefreshTokenFailureType?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func refreshToken(_ tokens: BrivoCore.BrivoTokens, isolation: isolated (any _Concurrency.Actor)? = #isolation) async throws(BrivoCore.BrivoError) -> BrivoCore.BrivoTokens
   #endif
   open func updateRequestTokensAfterTokenRefresh(for requestInfo: BrivoNetworkCore.HTTPSRequestInfo, token: Swift.String)
   @objc deinit
@@ -79,6 +93,8 @@ public enum BrivoOnAirHeaderField {
 public enum BrivoNetworkCoreEndPoint : Swift.String {
   case oauth
   case pass
+  case ssoDetails
+  case ssoAuth
   case sites
   case digitalCredential
   case accessPoints
@@ -162,6 +178,8 @@ public struct SmartHomeHeaderFields {
 }
 public enum BrivoNetworkCoreQueryParameter : Swift.String {
   case offset, pageSize, filter, email, username, password, property, lookup, company, id, page, limit, product, name, level
+  case connectionId
+  case passId
   case grantType
   case accessCode
   case refreshToken
@@ -191,6 +209,10 @@ public enum BrivoOnAirErrorStatusCode {
   public static let other: Swift.Int
   public static let accessPointNotFound: Swift.Int
   public static let passMissingCredentials: Swift.Int
+  public static let ssoAuthenticationCancelled: Swift.Int
+  public static let ssoAuthenticationFailed: Swift.Int
+  public static let ssoInvalidConnectionId: Swift.Int
+  public static let ssoInvalidPassId: Swift.Int
 }
 @objc @_inheritsConvenienceInitializers public class BrivoOnAirErrors : ObjectiveC.NSObject {
   public static let serverCallError: BrivoCore.BrivoError
@@ -204,6 +226,10 @@ public enum BrivoOnAirErrorStatusCode {
   public static let tokenRefreshAlreadyInProgressError: BrivoCore.BrivoError
   public static let accessPointNotFoundError: BrivoCore.BrivoError
   public static let passMissingCredentialsError: BrivoCore.BrivoError
+  public static let ssoAuthenticationCancelledError: BrivoCore.BrivoError
+  public static let ssoInvalidConnectionIdError: BrivoCore.BrivoError
+  public static let ssoInvalidPassIdError: BrivoCore.BrivoError
+  public static func ssoAuthenticationFailedError(_ description: Swift.String) -> BrivoCore.BrivoError
   public static func brivoOnAirErrorWithDescription(_ description: Swift.String) -> BrivoCore.BrivoError
   #if compiler(>=5.3) && $NonescapableTypes
   public static func refreshTokenErrorWithDescription(_ description: Swift.String?) -> BrivoCore.BrivoError
@@ -236,10 +262,20 @@ public class HTTPSRequest {
   public init(timeoutIntervalForRequest: Foundation.TimeInterval? = BrivoNetworkCoreConstants.sessionRequestTimeoutInterval)
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use performRequest(_:isolation:) instead.")
   public func performRequest(requestInfo: BrivoNetworkCore.HTTPSRequestInfo, completion: BrivoNetworkCore.HTTPSRequest.ResponseType? = nil)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func performRequest(_ requestInfo: BrivoNetworkCore.HTTPSRequestInfo, isolation: isolated (any _Concurrency.Actor)? = #isolation) async throws(BrivoNetworkCore.HTTPSRequestFailure) -> BrivoNetworkCore.HTTPSResponse
   #endif
   public func cancel()
   @objc deinit
+}
+public enum HTTPSRequestFailure : Swift.Error, Swift.Equatable {
+  case invalidURL
+  case transport(Foundation.NSError)
+  case noHTTPStatus
+  public static func == (a: BrivoNetworkCore.HTTPSRequestFailure, b: BrivoNetworkCore.HTTPSRequestFailure) -> Swift.Bool
 }
 public class HTTPSRequestInfo {
   final public let baseURLString: Swift.String
@@ -254,6 +290,21 @@ public class HTTPSRequestInfo {
   public init(baseURLString: Swift.String, endPoint: Swift.String?, method: BrivoNetworkCore.HTTPSMethod, body: Foundation.Data? = nil, parameters: [Swift.String : Swift.String?]? = nil, headers: [Swift.String : Swift.String]? = nil, tokens: BrivoCore.BrivoTokens? = nil, maxRetryCount: Swift.Int = 1)
   #endif
   @objc deinit
+}
+public struct HTTPSResponse : Swift.Equatable, Swift.Sendable {
+  public let statusCode: Swift.Int
+  public let data: Foundation.Data?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(statusCode: Swift.Int, data: Foundation.Data?)
+  #endif
+  public static func == (a: BrivoNetworkCore.HTTPSResponse, b: BrivoNetworkCore.HTTPSResponse) -> Swift.Bool
+}
+public struct ResponseWithTokens {
+  public let response: BrivoNetworkCore.BrivoOnAirResponse?
+  public let brivoTokens: BrivoCore.BrivoTokens?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(response: BrivoNetworkCore.BrivoOnAirResponse?, brivoTokens: BrivoCore.BrivoTokens?)
+  #endif
 }
 @objc public class SmartHomeTokens : ObjectiveC.NSObject, Swift.Codable {
   public var token: Swift.String?

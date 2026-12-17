@@ -47,20 +47,15 @@ A typical lifecycle:
 
 | Requirement | Value |
 |-------------|-------|
-| Minimum iOS deployment target | **iOS 17.0** |
-| Swift | Built with **Swift 5.9** (`swift-tools-version: 5.9`) |
+| Minimum iOS deployment target | **iOS 16.0** |
+| Swift | Built with **Swift 6.2.3**; the package manifest declares `swift-tools-version: 5.9` |
 | Distribution | Swift Package Manager (binary `.xcframework` targets) |
-| Xcode | **Confirm with Brivo** — published references are inconsistent |
-
-> [!NOTE]
-> The recommended Xcode version is unconfirmed (Brivo's published material disagrees on the exact
-> version). The package itself declares Swift tools version 5.9; use a current Xcode that ships
-> with Swift 5.9 or newer and confirm the exact supported version with Brivo.
+| Xcode | **Xcode 26.2 or later** (the frameworks are built with Xcode 26.2) |
 
 You can read the SDK version at runtime:
 
 ```swift
-let version = BrivoSDK.sdkVersion   // e.g. "v3.4.0", or "Not available"
+let version = BrivoSDK.sdkVersion   // e.g. "v3.9.0", or "Not available"
 ```
 
 ---
@@ -74,7 +69,7 @@ The Brivo Mobile SDK ships as a Swift Package containing prebuilt `.xcframework`
 1. In Xcode, open **File ▸ Add Package Dependencies…**
 2. In the search field, enter the package URL:
    `https://github.com/brivo-mobile-team/brivo-mobile-sdk-ios.git`
-3. Choose the latest/desired version (e.g. **3.4.0**).
+3. Choose the latest/desired version (e.g. **3.9.0**).
 4. Select the **BrivoMobileSDK** product.
 
 ### Adding the package in a `Package.swift` manifest
@@ -83,7 +78,7 @@ The Brivo Mobile SDK ships as a Swift Package containing prebuilt `.xcframework`
 dependencies: [
     .package(
         url: "https://github.com/brivo-mobile-team/brivo-mobile-sdk-ios.git",
-        from: "3.4.0"
+        from: "3.9.0"
     )
 ],
 targets: [
@@ -192,11 +187,48 @@ let bleConfig = BrivoBLEConfiguration(
 // .brivoBLEConfiguration(bleConfig)
 ```
 
+### Logging
+
+`isConsoleLoggingEnabled` controls the SDK's own console output. To receive the SDK's log lines in
+your own logger, conform a type to `LoggingMonitor` and register it with `BrivoSDK.instance`:
+
+```swift
+final class AppLogMonitor: LoggingMonitor {
+    let acceptedLogLevels: Set<SDKLogLevel> = [.info, .warning, .error]
+
+    func sendLog(
+        subsystem: String,
+        level: SDKLogLevel,
+        message: String,
+        tag: String?,
+        metadata: [String: LoggerMetadataValueType?]?,
+        file: String,
+        function: String,
+        line: Int
+    ) {
+        // write the line to your own log
+    }
+}
+
+let monitor = AppLogMonitor()
+BrivoSDK.instance.addLoggingMonitor(monitor)
+// to stop receiving logs:
+BrivoSDK.instance.removeLoggingMonitor(monitor)
+```
+
+- `LoggingMonitor` is `Identifiable`. A class gets its `id` automatically; a struct must provide
+  one. Registering a monitor whose `id` is already registered replaces the earlier registration.
+- `addLoggingMonitor(_:)` calls the monitor on the SDK's internal serial queue, one line at a time,
+  in emission order. `addLoggingMonitor(_:queue:)` calls it on a serial queue you pass instead, such
+  as your own logger's queue, so your lines and the SDK's stay in one order.
+- After `removeLoggingMonitor(_:)` returns, nothing new is queued for the monitor; lines already
+  queued may still arrive.
+
 ### Device ID & SDK version
 
 ```swift
 let deviceId = BrivoSDK.instance.getDeviceId()   // stable per-install UUID (dashes stripped)
-let version  = BrivoSDK.sdkVersion               // "v3.4.0"
+let version  = BrivoSDK.sdkVersion               // "v3.9.0"
 ```
 
 `getDeviceId()` generates and persists a UUID on first call and returns the same value thereafter.
@@ -216,6 +248,10 @@ let version  = BrivoSDK.sdkVersion               // "v3.4.0"
 | Bluetooth | `NSBluetoothAlwaysUsageDescription` | Any BLE unlock (native Brivo BLE, continuous scanning) |
 | Wi-Fi / trusted networks | `NSLocationWhenInUseUsageDescription` | Reading the connected Wi-Fi SSID for trusted-network unlocks (iOS gates SSID access behind Location) |
 | Two-factor (biometric) | `NSFaceIDUsageDescription` | Two-factor unlocks that use Face ID |
+
+Trusted-network unlocks also need the **Access Wi-Fi Information** capability
+(`com.apple.developer.networking.wifi-info` entitlement): without it iOS does not return the
+connected network, so the SDK cannot read the SSID.
 
 You will typically also declare the relevant background modes for BLE and location, for example
 in `Info.plist`:
@@ -247,7 +283,9 @@ public class BrivoOnairPass: NSObject, Codable {
     public var accountName: String?
     public var sites: [BrivoSite]?
     public var brivoOnairPassCredentials: BrivoOnairPassCredentials?  // userId + tokens
+    public var state: BrivoPassState  // .active, .suspended, .ssoRequired or .unknown(String)
     public var firstName: String?
+    public var middleName: String?
     public var lastName: String?
     // …
 }
@@ -359,13 +397,25 @@ injecting it at configuration time:
 ```swift
 final class MyTokenRefresher: TokenRefresher {
     func refreshToken(brivoTokens: BrivoTokens) async throws -> BrivoTokens {
-        // return refreshed tokens
+        let refreshed: BrivoTokens = try await refreshWithYourBackend(brivoTokens)
+        return refreshed
     }
 }
 
+// e.g. a stored property, so it outlives configuration (see below)
+let tokenRefresher = MyTokenRefresher()
+
 // at configuration:
-.tokenRefresher(MyTokenRefresher())
+.tokenRefresher(tokenRefresher)
 ```
+
+> [!IMPORTANT]
+> The SDK holds the refresher **weakly**. If nothing else keeps it alive, it is released straight
+> away and the SDK silently uses its default token refresh instead of yours. Passing a new instance
+> inline, as in `.tokenRefresher(MyTokenRefresher())`, has exactly that effect.
+
+A `BrivoError` your refresher throws reaches `BrivoSDKOnAir.instance().onRefreshTokenFailed` and the failed
+call unchanged; any other error arrives as -3008 (`refreshTokenFailed`) with its description.
 
 ### Provide pass data for an unlock
 
@@ -511,16 +561,13 @@ Each emitted `BrivoResult` carries an `accessPointCommunicationState`, an option
 
 | State | Meaning |
 |-------|---------|
+| `authenticating` | Two-factor door: the device-owner prompt is being shown (see [Two-factor](#two-factor--biometric-unlocks)) |
 | `scanning` | Searching for a matching reader (BLE) |
 | `connecting` | Establishing a connection to the reader |
 | `communicating` | Exchanging the unlock transaction |
 | `nearestReaderFound` | The unlock operation picked the closest reader (see below) |
 | `success` | The door was unlocked |
 | `failed` | The unlock failed; inspect `result.error` |
-
-> [!NOTE]
-> `AccessPointCommunicationState` also contains a legacy `shouldContinue` case that is deprecated
-> and should be ignored — do not branch on it.
 
 ### Door types
 
@@ -599,7 +646,7 @@ let access = BrivoSDKAccess.instance()
 // Scanning lives only while this task consumes the stream.
 let scanTask = Task {
     let events = try await access.startScanForNearbyDevicesWithSDKStorage()
-    for await event in events {
+    scan: for await event in events {
         switch event {
         case .devicesUpdated(let devices):
             // devices: [NearbyDevice], each with a `.rssi` (signal strength)
@@ -607,7 +654,7 @@ let scanTask = Task {
                 for try await result in access.unlockDiscoveredAccessPoint(device: nearest) {
                     // handle result
                 }
-                break   // unlocked — the loop ends, and the scan ends with it
+                break scan   // leaves the loop, which ends the scan; a plain `break` only leaves the switch
             }
         case .stateChanged(let state):
             print("Scanner state: \(state)")
@@ -658,6 +705,7 @@ The stream yields `ContinuousScannerEvent` values:
 | `.scanAlreadyInProgress` | A scan is already running — stop it before starting another |
 | `.missingValidAccessPointsForContinuousScan` | None of the passes contained a scannable BLE access point; the stream finishes |
 | `.providerFailed(provider:underlyingError:)` | The native Brivo BLE scanner hit a permanent error |
+| `.bluetoothUnavailable(state:)` | Bluetooth is unauthorized or unsupported (`state` is the `CBManagerState`); scanning resumes if Bluetooth later powers on |
 
 `NearbyDevice` exposes the signal strength used for ranking:
 
@@ -677,13 +725,16 @@ Two-factor uses on-device biometrics (Face ID / Touch ID) or the device passcode
 `BrivoSDKLocalAuthentication`, which wraps `LAPolicy.deviceOwnerAuthentication`.
 
 ```swift
-public class BrivoSDKLocalAuthentication {
+public class BrivoSDKLocalAuthentication: NSObject {
     public static let instance: BrivoSDKLocalAuthentication
+    public static var twoFactorUnlockReason: String { get }
     public func canAuthenticate() async -> Result<Void, BrivoError>
-    public func authenticate() async -> Result<Void, BrivoError>
-    public func cancelAuthentication()
+    public func authenticate(reason: String) async throws(BrivoError)
 }
 ```
+
+To cancel a prompt you started with `authenticate(reason:)`, cancel the task that awaits it.
+`authenticate()`, `authenticate(localizedReason:)` and `cancelAuthentication()` are deprecated.
 
 You can probe availability up front:
 
@@ -696,11 +747,14 @@ if case .failure(let error) = await auth.canAuthenticate() {
 
 > [!IMPORTANT]
 > When an access point is two-factor enabled (`BrivoSelectedAccessPoint.isTwoFactorEnabled == true`),
-> the biometric prompt is performed **internally by the unlock flow** — you do not call
-> `authenticate()` yourself during a normal unlock. There is **no `.authenticate`
-> communication state**: the unlock stream emits the usual progress states and resolves to
-> `.success` or `.failed` after authentication completes (a cancelled/failed biometric surfaces as
-> a `.failed` result carrying a `BrivoLocalAuthenticationErrors` error).
+> the prompt is performed **internally by the unlock flow** — you do not call `authenticate(reason:)`
+> yourself during a normal unlock. The unlock stream emits `.authenticating` before the prompt, then
+> the usual progress states, and resolves to `.success` or `.failed` (a failed or dismissed prompt
+> surfaces as a `.failed` result carrying a `BrivoLocalAuthenticationErrors` error).
+
+The prompt shows `BrivoSDKLocalAuthentication.twoFactorUnlockReason`: the
+`brivoSDKTwoFactorUnlockReason` string from your app's `Localizable` strings table, or
+"to unlock the door" if your app does not define it.
 
 Remember to add `NSFaceIDUsageDescription` to your app's `Info.plist` (see [§5](#5-permissions)).
 
@@ -767,7 +821,7 @@ module-specific domain. These ranges are largely diagnostic — handle them gene
 - **Native BLE** — `BrivoBLEError`, domain `com.brivo.sdk.BrivoBLE`, codes **`-2000…-2024`**. Brivo
   BLE scan / connect / transaction failures. A few you may want to act on: `poweredOffError`
   (`-2001`), `unauthorizedError` (`-2005`), `scanTimeoutError` (`-2011`), `scannerBusy` (`-2012`).
-- **OnAir** — `BrivoOnAirErrors`, domain `BrivoError`, codes **`-3001…-3013`**. Networking, pass, and
+- **OnAir** — `BrivoOnAirErrors`, domain `BrivoError`, codes **`-3001…-3017`**. Networking, pass, and
   token failures: server call failed, missing response data, token refresh failed, SDK storage
   disabled, etc. (`-3012` / `-3013` are the access-point-resolution errors listed above.)
 
@@ -779,18 +833,19 @@ module-specific domain. These ranges are largely diagnostic — handle them gene
 
 ## 10. Keeping up to date & good practices
 
-- **Pin a version.** Depend on a specific release (e.g. `from: "3.4.0"`) rather than a branch, and
+- **Pin a version.** Depend on a specific release (e.g. `from: "3.9.0"`) rather than a branch, and
   bump deliberately. Read `BrivoSDK.sdkVersion` at runtime to confirm which version is shipping.
 - **Configure once, early.** Call `BrivoSDK.instance.configure(...)` at app launch before any
   OnAir/Access call. Calling SDK APIs before configuration throws
   `EmptyPropertyError.emptyConfiguration`.
 - **Own your permissions.** The SDK does not vend `Info.plist` usage strings. Add
   `NSBluetoothAlwaysUsageDescription`, `NSLocationWhenInUseUsageDescription`,
-  `NSFaceIDUsageDescription`, and the relevant `UIBackgroundModes` yourself (see [§5](#5-permissions)).
+  `NSFaceIDUsageDescription`, and the relevant `UIBackgroundModes` yourself, plus the Access Wi-Fi
+  Information entitlement for trusted-network unlocks (see [§5](#5-permissions)).
 - **Treat RSSI as approximate.** Continuous scanning ranks readers by signal strength, not distance;
   design your UX accordingly (see [§8](#8-unlocking-doors)).
-- **Avoid deprecated APIs.** Do not branch on `AccessPointCommunicationState.shouldContinue`, and do
-  not use the deprecated `BrivoError` members.
+- **Avoid deprecated APIs.** Do not use the deprecated `BrivoError` members or the deprecated
+  `BrivoSDKLocalAuthentication` methods.
 - **Handle the full result stream.** Consume the `AsyncThrowingStream` to completion and switch on
   `accessPointCommunicationState`, reading `result.error` on `.failed`.
 

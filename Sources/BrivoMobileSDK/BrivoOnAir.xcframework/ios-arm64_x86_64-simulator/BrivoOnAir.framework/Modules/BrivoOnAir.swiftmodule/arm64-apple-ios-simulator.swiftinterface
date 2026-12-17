@@ -1,7 +1,8 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target arm64-apple-ios17.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoOnAir
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoOnAir
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import AuthenticationServices
 import BrivoCore
 import BrivoNetworkCore
 @_exported import BrivoOnAir
@@ -9,6 +10,7 @@ import CoreLocation
 import Foundation
 import NetworkExtension
 import Swift
+import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
@@ -195,6 +197,7 @@ extension BrivoOnAir.BrivoOnairPass {
 }
 @objc @_inheritsConvenienceInitializers public class BrivoOnairPass : ObjectiveC.NSObject, Swift.Codable {
   public var pass: Swift.String?
+  public var state: BrivoCore.BrivoPassState
   public var bleCredential: Swift.String?
   public var bleAuthTimeFrame: Swift.Int32
   public var enabled: Swift.String?
@@ -204,6 +207,7 @@ extension BrivoOnAir.BrivoOnairPass {
   public var brivoOnairPassCredentials: BrivoOnAir.BrivoOnairPassCredentials?
   public var userImage: BrivoOnAir.BrivoUserImage?
   public var firstName: Swift.String?
+  public var middleName: Swift.String?
   public var lastName: Swift.String?
   public var enablePassTransfer: Swift.Bool
   public var nfcEnabled: Swift.Bool
@@ -211,6 +215,7 @@ extension BrivoOnAir.BrivoOnairPass {
   public var hasHidOrigoMobilePass: Swift.Bool
   public var hidOrigoWalletPassEnabled: Swift.Bool
   public var dormakabaMobilePassEnabled: Swift.Bool
+  public var allegionPreProvisioned: Swift.Bool?
   @objc override dynamic public init()
   required public init(from decoder: any Swift.Decoder) throws
   public func encode(to encoder: any Swift.Encoder) throws
@@ -222,6 +227,9 @@ extension BrivoOnAir.BrivoOnairPass {
     get
   }
   #endif
+  public var canUnlock: Swift.Bool {
+    get
+  }
   #if compiler(>=5.3) && $NonescapableTypes
   public var asJsonString: Swift.String? {
     get
@@ -257,13 +265,15 @@ public struct ReaderCommandAccessPoints : Swift.Codable {
 }
 public struct ReaderCommandOutputs : Swift.Codable {
   public var objectId: Swift.Int
-  public var boardNumber: Swift.Int
+  public var boardNumber: Swift.Int?
   public var pointAddressId: Swift.String?
   public var panelObjectId: Swift.Int
   public var behavior: Swift.Int
   public var behaviorArgument: Swift.Int
   public var outputType: Swift.Int
   public var panelName: Swift.String?
+  public var deviceType: Swift.String?
+  public var outputOption: Swift.Int?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -276,10 +286,10 @@ public struct BrivoReaderCommand : Swift.Codable {
   public var numberOfSwipes: Swift.Int
   public var swipeDelay: Swift.Int
   public var outputDelay: Swift.Int
-  public var inputDeviceObjectId: Swift.Int
+  public var inputDeviceObjectId: Swift.Int?
   public var inputDeviceName: Swift.String?
-  public var inputDeviceState: Swift.Int
-  public var inSchedule: Swift.Bool
+  public var inputDeviceState: Swift.Int?
+  public var inSchedule: Swift.Bool?
   public var inputDeviceStatus: Swift.Int?
   public var inputDeviceStatusUpdated: Swift.String?
   public var readerCommandGroups: [BrivoOnAir.ReaderCommandGroups]
@@ -288,14 +298,18 @@ public struct BrivoReaderCommand : Swift.Codable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BrivoSDKOnAir : ObjectiveC.NSObject, BrivoOnAir.IBrivoSDKOnAir {
+@objc @_hasMissingDesignatedInitializers public class BrivoSDKOnAir : ObjectiveC.NSObject, BrivoOnAir.IBrivoSDKOnAir {
+  #if compiler(>=5.3) && $NonescapableTypes
   public var onRefreshTokenFailed: BrivoOnAir.OnRefreshTokenFailureType? {
     get
     set
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var brivoOnAirHTTPSRequest: BrivoNetworkCore.BrivoHTTPSRequest? {
     get
   }
+  #endif
   public static func instance() throws -> BrivoOnAir.BrivoSDKOnAir
   #if compiler(>=5.3) && $NonescapableTypes
   public func authenticate(credential: BrivoOnAir.BrivoOnAirCredentials) async -> Swift.Result<BrivoCore.BrivoTokens?, BrivoCore.BrivoError>
@@ -311,6 +325,15 @@ public struct BrivoReaderCommand : Swift.Codable {
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public func getCurrentAdministrator(tokens: BrivoCore.BrivoTokens) async -> Swift.Result<BrivoOnAir.BrivoOnAirAdministrator?, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func getSsoDetails(tokens: BrivoCore.BrivoTokens) async -> Swift.Result<BrivoOnAir.BrivoSsoDetailsResult, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func getSsoAuthUrl(tokens: BrivoCore.BrivoTokens, connectionId: Swift.String, passId: Swift.String) async -> Swift.Result<BrivoOnAir.BrivoSsoAuthUrlResponse, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor public func authenticate(url: Foundation.URL, callbackURLScheme: Swift.String) async -> Swift.Result<Foundation.URL, BrivoCore.BrivoError>
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public func retrieveSites(tokens: BrivoCore.BrivoTokens, offset: Swift.Int, siteName: Swift.String?) async -> Swift.Result<BrivoOnAir.BrivoSites, BrivoCore.BrivoError>
@@ -426,6 +449,30 @@ public struct BrivoSites : Swift.Codable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
+public struct BrivoSsoAuthUrlResponse : Swift.Codable, Swift.Equatable {
+  public let url: Swift.String
+  public init(url: Swift.String)
+  public static func == (a: BrivoOnAir.BrivoSsoAuthUrlResponse, b: BrivoOnAir.BrivoSsoAuthUrlResponse) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct BrivoSsoConnection : Swift.Codable, Swift.Equatable, Swift.Identifiable {
+  public let connectionId: Swift.String
+  public let brand: Swift.String
+  public var id: Swift.String {
+    get
+  }
+  public init(connectionId: Swift.String, brand: Swift.String)
+  public static func == (a: BrivoOnAir.BrivoSsoConnection, b: BrivoOnAir.BrivoSsoConnection) -> Swift.Bool
+  public typealias ID = Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum BrivoSsoDetailsResult : Swift.Equatable {
+  case connections([BrivoOnAir.BrivoSsoConnection])
+  case noConnections
+  public static func == (a: BrivoOnAir.BrivoSsoDetailsResult, b: BrivoOnAir.BrivoSsoDetailsResult) -> Swift.Bool
+}
 public struct BrivoThermostat : Swift.Codable, Swift.Equatable {
   public let id: Swift.Int
   public let name: Swift.String
@@ -510,6 +557,17 @@ public struct BrivoThermostatUpdateSettingsBody : Swift.Encodable {
   public init(mode: Swift.String, fanMode: Swift.String?, heatSetpoint: Swift.Double, coolSetpoint: Swift.Double)
   #endif
   public func encode(to encoder: any Swift.Encoder) throws
+}
+public enum BrivoTokenClaims {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func expiry(of token: Swift.String) -> Foundation.Date?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func userId(of token: Swift.String) -> Swift.String?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func issued(of token: Swift.String) -> Foundation.Date?
+  #endif
 }
 @objc @_inheritsConvenienceInitializers public class BrivoUserImage : ObjectiveC.NSObject, Swift.Codable {
   public var userImageUri: Swift.String?
@@ -598,6 +656,15 @@ public protocol IBrivoSDKOnAir {
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   func getCurrentAdministrator(tokens: BrivoCore.BrivoTokens) async -> Swift.Result<BrivoOnAir.BrivoOnAirAdministrator?, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  func getSsoDetails(tokens: BrivoCore.BrivoTokens) async -> Swift.Result<BrivoOnAir.BrivoSsoDetailsResult, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  func getSsoAuthUrl(tokens: BrivoCore.BrivoTokens, connectionId: Swift.String, passId: Swift.String) async -> Swift.Result<BrivoOnAir.BrivoSsoAuthUrlResponse, BrivoCore.BrivoError>
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor func authenticate(url: Foundation.URL, callbackURLScheme: Swift.String) async -> Swift.Result<Foundation.URL, BrivoCore.BrivoError>
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   func getReaderCommands(tokens: BrivoCore.BrivoTokens, accessPointIds: [Swift.String]) async -> Swift.Result<[BrivoOnAir.BrivoReaderCommand], BrivoCore.BrivoError>

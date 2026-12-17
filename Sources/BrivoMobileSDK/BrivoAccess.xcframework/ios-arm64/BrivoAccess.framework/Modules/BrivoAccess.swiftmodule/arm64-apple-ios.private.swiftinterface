@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target arm64-apple-ios17.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoAccess
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoAccess
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import BrivoBLE
 import BrivoCore
 import BrivoLocalAuthentication
@@ -107,6 +107,7 @@ public enum ScannerError : Swift.Error, Swift.Equatable {
   case scanAlreadyInProgress
   case missingValidAccessPointsForContinuousScan
   case providerFailed(provider: BrivoAccess.SDKModule, underlyingError: any Swift.Error)
+  case bluetoothUnavailable(state: CoreBluetooth.CBManagerState)
   public static func == (lhs: BrivoAccess.ScannerError, rhs: BrivoAccess.ScannerError) -> Swift.Bool
 }
 public enum ContinuousScannerEvent : Swift.Equatable {
@@ -125,16 +126,16 @@ public enum ScannerState : Swift.Equatable {
     get
   }
 }
-@objc public class ContinuousScannerService : ObjectiveC.NSObject {
-  public var scannerState: BrivoAccess.ScannerState
-  public init(bleConnectionManager: BrivoBLE.BLEConnectionManagerV2)
-  public func stopScanning()
-  public func startScanning(credentials: [BrivoBLE.BrivoBLECredential]) -> _Concurrency.AsyncStream<BrivoAccess.ContinuousScannerEvent>
+@objc @_Concurrency.MainActor public class ContinuousScannerService : ObjectiveC.NSObject {
+  @_Concurrency.MainActor public var scannerState: BrivoAccess.ScannerState
+  @_Concurrency.MainActor public init(bleConnectionManager: BrivoBLE.BLEConnectionManagerV2)
+  @_Concurrency.MainActor public func stopScanning()
+  @_Concurrency.MainActor public func startScanning(credentials: [BrivoBLE.BrivoBLECredential]) -> _Concurrency.AsyncStream<BrivoAccess.ContinuousScannerEvent>
   #if compiler(>=5.3) && $NonescapableTypes
-  public func getOriginalBrivoValidBLEDevice(for deviceId: Swift.Int) -> BrivoBLE.ValidBLEDevice?
+  @_Concurrency.MainActor public func getOriginalBrivoValidBLEDevice(for deviceId: Swift.Int) -> BrivoBLE.ValidBLEDevice?
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  public func getOriginalBrivoDevice(for deviceId: Swift.Int) -> BrivoCore.NearbyDevice?
+  @_Concurrency.MainActor public func getOriginalBrivoDevice(for deviceId: Swift.Int) -> BrivoCore.NearbyDevice?
   #endif
   @objc deinit
 }
@@ -214,5 +215,6 @@ extension BrivoAccess.SDKModule : Swift.RawRepresentable {}
 extension BrivoAccess.RefreshCredentialErrorType : Swift.Equatable {}
 extension BrivoAccess.RefreshCredentialErrorType : Swift.Hashable {}
 extension BrivoAccess.ScannerState : Swift.Hashable {}
+extension BrivoAccess.ContinuousScannerService : Swift.Sendable {}
 extension BrivoAccess.UnlockStrategy : Swift.Equatable {}
 extension BrivoAccess.UnlockStrategy : Swift.Hashable {}

@@ -34,6 +34,7 @@
 		5D9E0D382DE4A25F00A49DC4 /* AccessibilityIds.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9E0D2D2DE4A25F00A49DC4 /* AccessibilityIds.swift */; };
 		5D9E0D392DE4A25F00A49DC4 /* (null) in Sources */ = {isa = PBXBuildFile; };
 		5D9E0D3B2DE4A25F00A49DC4 /* ActivityIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9E0D2E2DE4A25F00A49DC4 /* ActivityIndicator.swift */; };
+		AB5C00000000000000000A02 /* AsyncButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5C00000000000000000A01 /* AsyncButton.swift */; };
 		5D9E0D3C2DE4A25F00A49DC4 /* BrivoPassesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9E0D232DE4A25F00A49DC4 /* BrivoPassesViewModel.swift */; };
 		5D9E0D3D2DE4A25F00A49DC4 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9E0D302DE4A25F00A49DC4 /* View+Extensions.swift */; };
 		5D9E0D402DE4A25F00A49DC4 /* AccessPointView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9E0D202DE4A25F00A49DC4 /* AccessPointView.swift */; };
@@ -79,6 +80,7 @@
 		5D9E0D2B2DE4A25F00A49DC4 /* UserDefaultsAccessService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsAccessService.swift; sourceTree = "<group>"; };
 		5D9E0D2D2DE4A25F00A49DC4 /* AccessibilityIds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityIds.swift; sourceTree = "<group>"; };
 		5D9E0D2E2DE4A25F00A49DC4 /* ActivityIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityIndicator.swift; sourceTree = "<group>"; };
+		AB5C00000000000000000A01 /* AsyncButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncButton.swift; sourceTree = "<group>"; };
 		5D9E0D2F2DE4A25F00A49DC4 /* Toast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toast.swift; sourceTree = "<group>"; };
 		5D9E0D302DE4A25F00A49DC4 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
 		76586EF52FE2774C000D2B80 /* MagicButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicButtonView.swift; sourceTree = "<group>"; };
@@ -205,6 +207,7 @@
 			children = (
 				5D9E0D2D2DE4A25F00A49DC4 /* AccessibilityIds.swift */,
 				5D9E0D2E2DE4A25F00A49DC4 /* ActivityIndicator.swift */,
+				AB5C00000000000000000A01 /* AsyncButton.swift */,
 				5D9E0D2F2DE4A25F00A49DC4 /* Toast.swift */,
 				5D9E0D302DE4A25F00A49DC4 /* View+Extensions.swift */,
 			);
@@ -331,7 +334,7 @@
 			);
 			mainGroup = E09E3DBD2BA1F50000B2F901;
 			packageReferences = (
-				C01AD58A2FE5377D0044F12A /* XCLocalSwiftPackageReference "../Distribution/Allegion" */,
+				C01AD58A2FE5377D0044F12A /* XCLocalSwiftPackageReference ".." */,
 			);
 			productRefGroup = E09E3DC72BA1F50000B2F901 /* Products */;
 			projectDirPath = "";
@@ -387,6 +390,7 @@
 				5D9E0D382DE4A25F00A49DC4 /* AccessibilityIds.swift in Sources */,
 				5D9E0D392DE4A25F00A49DC4 /* (null) in Sources */,
 				5D9E0D3B2DE4A25F00A49DC4 /* ActivityIndicator.swift in Sources */,
+				AB5C00000000000000000A02 /* AsyncButton.swift in Sources */,
 				5D9E0D3C2DE4A25F00A49DC4 /* BrivoPassesViewModel.swift in Sources */,
 				5D9E0D3D2DE4A25F00A49DC4 /* View+Extensions.swift in Sources */,
 				0C803C332E72B6EB00351E47 /* InfoRow.swift in Sources */,
@@ -456,7 +460,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 3.6.2;
+				MARKETING_VERSION = 3.9.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -514,7 +518,7 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 3.6.2;
+				MARKETING_VERSION = 3.9.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -626,7 +630,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		C01AD58A2FE5377D0044F12A /* XCLocalSwiftPackageReference "../Distribution/Allegion" */ = {
+		C01AD58A2FE5377D0044F12A /* XCLocalSwiftPackageReference ".." */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ..;
 		};

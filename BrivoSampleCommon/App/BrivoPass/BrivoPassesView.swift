@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import BrivoCore
 import BrivoOnAir
 
 struct BrivoPassesView: View {
@@ -47,6 +48,18 @@ struct BrivoPassesView: View {
             duration: Toast.short
         )
         .alert(isPresented: $viewModel.isShowingAlert) { alert }
+        .confirmationDialog(
+            "Choose an SSO provider",
+            isPresented: $viewModel.isShowingSSOConnectionPicker,
+            titleVisibility: .visible
+        ) {
+            ForEach(viewModel.ssoConnections) { connection in
+                Button("\(connection.brand) — \(connection.connectionId)") {
+                    viewModel.selectSSOConnection(connection)
+                }
+            }
+            Button("Cancel", role: .cancel) {}
+        }
         .onReceive(NotificationCenter.default.publisher(
             for: UIScene.willEnterForegroundNotification)) { _ in
                 Task {
@@ -65,6 +78,7 @@ struct BrivoPassesView: View {
                     InfoRow(key: "Account ID",   value: "\(passUIModel.onAirPass.accountId)", showToast: $shouldShowCopyToast)
                     InfoRow(key: "User Name",    value: "\(passUIModel.onAirPass.firstName ?? "") \(passUIModel.onAirPass.lastName ?? "")", showToast: $shouldShowCopyToast)
                     InfoRow(key: "Pass ID",      value:  "\(passUIModel.onAirPass.passId ?? "")", showToast: $shouldShowCopyToast)
+                    stateRows(for: passUIModel.onAirPass)
                 } header: {
                     HeaderWithInfo(title: "Pass details") {
                         viewModel.getPassUIModel(passItem: passUIModel)
@@ -80,8 +94,36 @@ struct BrivoPassesView: View {
         
     }
 
+    // Demonstrates the integrator pattern for the new pass states: show the state, warn when the
+    // pass can't be used, and — for an sso-required pass — surface the re-login CTA.
+    @ViewBuilder
+    private func stateRows(for pass: BrivoOnairPass) -> some View {
+        InfoRow(
+            key: "Pass State",
+            value: BrivoPassesViewModel.stateDisplayName(pass.state),
+            showToast: $shouldShowCopyToast
+        )
+        if let warning = BrivoPassesViewModel.stateWarning(for: pass) {
+            Text(warning)
+                .font(.footnote)
+                .foregroundStyle(.orange)
+        }
+        if pass.state == .ssoRequired {
+            AsyncButton(action: {
+                await viewModel.startSSOReLogin(for: pass)
+            }, label: {
+                Text("Re-login with SSO")
+            }, loadingView: {
+                ProgressView()
+            })
+        }
+    }
+
     private func listItem(passItem: BrivoOnAirPassListItem) -> some View {
-        Section {
+        // A non-usable pass (suspended / sso-required / unknown) carries no bleCredential and can't
+        // unlock, so the sample dims its doors and disables navigation into them.
+        let canUnlock = passItem.onAirPass.canUnlock
+        return Section {
             if let sites = passItem.onAirPass.sites {
                 if sites.isEmpty {
                     Text("There are no sites assigned to you")
@@ -97,6 +139,8 @@ struct BrivoPassesView: View {
                     } label: {
                         Text(site.siteName ?? "")
                     }
+                    .disabled(!canUnlock)
+                    .foregroundStyle(canUnlock ? .primary : .secondary)
                 }
             }
         }

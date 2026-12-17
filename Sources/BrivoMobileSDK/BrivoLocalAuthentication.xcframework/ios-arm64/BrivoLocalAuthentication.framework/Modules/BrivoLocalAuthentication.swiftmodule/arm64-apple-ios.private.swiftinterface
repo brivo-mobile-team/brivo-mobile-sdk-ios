@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target arm64-apple-ios17.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoLocalAuthentication
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoLocalAuthentication
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import BrivoCore
 import Foundation
 import LocalAuthentication
@@ -23,23 +23,47 @@ import _SwiftConcurrencyShims
   @objc override dynamic public init()
   @objc deinit
 }
+extension BrivoCore.BrivoError.Keys {
+  public static let localAuthenticationFailureReason: Swift.String
+}
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class BrivoSDKLocalAuthentication : ObjectiveC.NSObject, BrivoLocalAuthentication.IBrivoSDKLocalAuthentication {
   public static let instance: BrivoLocalAuthentication.BrivoSDKLocalAuthentication
+  public static var twoFactorUnlockReason: Swift.String {
+    get
+  }
   #if compiler(>=5.3) && $NonescapableTypes
   public func canAuthenticate() async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
   #endif
+  public func authenticate(reason: Swift.String) async throws(BrivoCore.BrivoError)
   #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use try await authenticate(reason: BrivoSDKLocalAuthentication.twoFactorUnlockReason) instead")
   public func authenticate() async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
   #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use try await authenticate(reason:) instead")
+  public func authenticate(localizedReason: Swift.String) async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
+  #endif
+  @available(*, deprecated, message: "Cancel the task that awaits authenticate(reason:) instead")
   public func cancelAuthentication()
   @objc deinit
 }
 public protocol IBrivoSDKLocalAuthentication {
+  @available(*, deprecated, message: "Cancel the task that awaits authenticate(reason:) instead")
   func cancelAuthentication()
   #if compiler(>=5.3) && $NonescapableTypes
   func canAuthenticate() async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
   #endif
+  func authenticate(reason: Swift.String) async throws(BrivoCore.BrivoError)
   #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use try await authenticate(reason: BrivoSDKLocalAuthentication.twoFactorUnlockReason) instead")
   func authenticate() async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
   #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Use try await authenticate(reason:) instead")
+  func authenticate(localizedReason: Swift.String) async -> Swift.Result<Swift.Void, BrivoCore.BrivoError>
+  #endif
+}
+extension BrivoLocalAuthentication.IBrivoSDKLocalAuthentication {
+  @available(*, deprecated, message: "Implement authenticate(reason:) instead")
+  public func authenticate(reason: Swift.String) async throws(BrivoCore.BrivoError)
 }

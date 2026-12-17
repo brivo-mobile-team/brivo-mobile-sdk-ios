@@ -36,6 +36,17 @@ class BrivoPassesViewModel: ObservableObject {
     
     @Published var passExtendedDetails: [ExtendedInfoItem] = []
 
+    // SSO re-login (EPIC-001-bmp-sso reference flow)
+    @Published var isShowingSSOConnectionPicker = false
+    @Published var ssoConnections: [BrivoSsoConnection] = []
+    private var ssoPassInFlight: BrivoOnairPass?
+    /// The VM owns the re-login task's lifecycle (started from a synchronous call site, cancelled on
+    /// re-entry / deinit).
+    private var ssoReLoginTask: Task<Void, Never>?
+    /// The redirect scheme the Auth0 session waits for. A real on-device run needs this scheme
+    /// registered with Auth0 and in the sample's URL types; here it is a documented placeholder.
+    static let ssoCallbackURLScheme = "brivopass"
+
     init() {
         cacheRegion(isEURegion: isEURegion)
         do {
@@ -78,6 +89,8 @@ class BrivoPassesViewModel: ObservableObject {
     
     func getPassUIModel(passItem: BrivoOnAirPassListItem) {
       passExtendedDetails = [
+        ExtendedInfoItem(name: "Pass State", value: Self.stateDisplayName(passItem.onAirPass.state)),
+        ExtendedInfoItem(name: "Can Unlock", value: passItem.onAirPass.canUnlock ? "Yes" : "No"),
         ExtendedInfoItem(name: "Pass Transfer Status", value: passItem.onAirPass.enablePassTransfer ? "Enabled" : "Disabled"),
         ExtendedInfoItem(name: "Brivo Wallet Pass Status", value:passItem.onAirPass.nfcEnabled ? "Enabled" : "Disabled"),
         ExtendedInfoItem(name: "Allegion BLE Credentials Status", value: passItem.onAirPass.hasAllegionBleCredentials ? "Enabled" : "Disabled"),
@@ -86,6 +99,121 @@ class BrivoPassesViewModel: ObservableObject {
         ExtendedInfoItem(name: "Dormakaba Mobile Pass",
                          value: passItem.onAirPass.dormakabaMobilePassEnabled ? "Enabled" : "Disabled")
         ]
+    }
+
+    // MARK: - Pass state (integrator reference)
+
+    /// Human label for a pass `state`. Sample-local: the SDK exposes the raw `BrivoPassState`; how it
+    /// is presented is the integrator's choice. An unknown state surfaces its raw wire value so an
+    /// integrator can log/report it.
+    static func stateDisplayName(_ state: BrivoPassState) -> String {
+        switch state {
+        case .active:            return "Active"
+        case .suspended:         return "Suspended"
+        case .ssoRequired:       return "SSO re-login required"
+        case .unknown(let raw):  return raw.isEmpty ? "Unknown" : "Unknown (\(raw))"
+        @unknown default:        return "Unknown"
+        }
+    }
+
+    /// The per-pass warning an integrator would surface for a non-usable pass, or `nil` when the
+    /// pass is usable.
+    static func stateWarning(for pass: BrivoOnairPass) -> String? {
+        guard !pass.canUnlock else { return nil }
+        switch pass.state {
+        case .suspended:   return "This pass is suspended. Its doors can't be used until the suspension is cleared."
+        case .ssoRequired: return "This pass requires SSO re-login before its doors can be used."
+        case .unknown:     return "This pass is in an unrecognised state and can't be used."
+        case .active:      return nil
+        @unknown default:  return "This pass is in an unrecognised state and can't be used."
+        }
+    }
+
+    /// Entry point for the `sso-required` re-login CTA. Resolves the user's SSO connections through
+    /// the SDK, lets the user pick one (when more than one), then drives the SDK-owned Auth0 login.
+    /// Reference flow for integrators (`EPIC-001-bmp-sso` / DEC-009 / DEC-019).
+    @MainActor
+    func startSSOReLogin(for pass: BrivoOnairPass) async {
+        guard let tokens = pass.brivoOnairPassCredentials?.tokens else {
+            showAlert(title: "SSO re-login", message: "This pass has no tokens to authenticate with.")
+            return
+        }
+        do {
+            switch try await BrivoSDKOnAir.instance().getSsoDetails(tokens: tokens) {
+            case .success(let details):
+                switch details {
+                case .noConnections:
+                    showAlert(title: "SSO re-login", message: "No SSO connections are configured for this user.")
+                case .connections(let connections):
+                    if connections.count == 1 {
+                        await completeSSOReLogin(pass: pass, tokens: tokens, connection: connections[0])
+                    } else {
+                        // More than one connection: let the user choose (iOS-system-components picker).
+                        ssoPassInFlight = pass
+                        ssoConnections = connections
+                        isShowingSSOConnectionPicker = true
+                    }
+                @unknown default:
+                    showAlert(title: "SSO re-login", message: "Unrecognised SSO result.")
+                }
+            case .failure(let error):
+                onError(error)
+            }
+        } catch {
+            onError(error)
+        }
+    }
+
+    /// Continues the flow after the user taps a connection in the picker. Synchronous entry point:
+    /// the VM owns the async task's lifecycle so the call site (a `confirmationDialog` `Button`) needs
+    /// no `Task` of its own. The async work runs on the main actor via the task below.
+    func selectSSOConnection(_ connection: BrivoSsoConnection) {
+        isShowingSSOConnectionPicker = false
+        guard let pass = ssoPassInFlight, let tokens = pass.brivoOnairPassCredentials?.tokens else { return }
+        ssoPassInFlight = nil
+        ssoReLoginTask?.cancel()
+        ssoReLoginTask = Task { @MainActor [weak self] in
+            await self?.completeSSOReLogin(pass: pass, tokens: tokens, connection: connection)
+        }
+    }
+
+    deinit {
+        ssoReLoginTask?.cancel()
+    }
+
+    @MainActor
+    private func completeSSOReLogin(pass: BrivoOnairPass, tokens: BrivoTokens, connection: BrivoSsoConnection) async {
+        do {
+            let sdk = try BrivoSDKOnAir.instance()
+            // The backend resolves the URL for a specific pass, so a pass with no id cannot be re-authenticated.
+            guard let passId = pass.passId else {
+                showAlert(title: "SSO re-login", message: "This pass has no id.")
+                return
+            }
+            // Resolve the Auth0 authorization URL for the chosen connection.
+            let authUrlResult = await sdk.getSsoAuthUrl(tokens: tokens,
+                                                        connectionId: connection.connectionId,
+                                                        passId: passId)
+            guard case .success(let response) = authUrlResult else {
+                if case .failure(let error) = authUrlResult { onError(error) }
+                return
+            }
+            guard let url = URL(string: response.url) else {
+                showAlert(title: "SSO re-login", message: "The authorization URL was invalid.")
+                return
+            }
+            // Run the SDK-owned Auth0 web-auth session.
+            switch await sdk.authenticate(url: url, callbackURLScheme: Self.ssoCallbackURLScheme) {
+            case .success:
+                // On success the backend flips the pass to active; refresh to reflect it.
+                showAlert(title: "SSO re-login", message: "Login succeeded. Refreshing passes…")
+                await refreshPasses()
+            case .failure(let error):
+                onError(error)
+            }
+        } catch {
+            onError(error)
+        }
     }
 
     @MainActor

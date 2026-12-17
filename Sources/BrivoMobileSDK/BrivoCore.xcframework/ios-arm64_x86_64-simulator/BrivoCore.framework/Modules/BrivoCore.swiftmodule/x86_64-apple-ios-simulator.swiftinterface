@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target x86_64-apple-ios17.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoCore
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BrivoCore
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import Foundation
 import Network
 import OSLog
@@ -17,6 +17,7 @@ public enum AccessPointCommunicationState : Swift.Int, Swift.Codable {
   case success
   case failed
   case nearestReaderFound
+  case authenticating
   #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
   #endif
@@ -67,7 +68,7 @@ public struct BrivoBLEAllegionConfiguration : Swift.Equatable {
   public let integrationId: Swift.String
   public let scanningTimeoutDuration: Swift.Duration
   public let connectionTimeoutDuration: Swift.Duration
-  public init(subscriptionKey: Swift.String, integrationId: Swift.String, scanningTimeoutDuration: Swift.Duration = .seconds(10), connectionTimeoutDuration: Swift.Duration = .seconds(10))
+  public init(subscriptionKey: Swift.String, integrationId: Swift.String, scanningTimeoutDuration: Swift.Duration = .seconds(10), connectionTimeoutDuration: Swift.Duration = .seconds(25))
   public static func == (a: BrivoCore.BrivoBLEAllegionConfiguration, b: BrivoCore.BrivoBLEAllegionConfiguration) -> Swift.Bool
 }
 public struct BrivoBLEConfiguration : Swift.Equatable {
@@ -188,6 +189,10 @@ public class BrivoLogger<TagType> : @unchecked Swift.Sendable where TagType : Sw
   public func add(output: any BrivoCore.LoggerOutput)
   public func removeAllOutputs()
   #if compiler(>=5.3) && $NonescapableTypes
+  public func add(monitor: any BrivoCore.LoggerOutput, queue: Dispatch.DispatchQueue? = nil)
+  #endif
+  public func remove(monitor: any BrivoCore.LoggerOutput)
+  #if compiler(>=5.3) && $NonescapableTypes
   public func error(_ message: Swift.String, tag: TagType?, metadata: [Swift.String : (any Swift.CustomStringConvertible & Swift.Sendable)?]? = nil, file: Swift.String = #file, function: Swift.String = #function, line: Swift.Int = #line)
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
@@ -203,6 +208,15 @@ public class BrivoLogger<TagType> : @unchecked Swift.Sendable where TagType : Sw
   public func verbose(_ message: Swift.String, tag: TagType?, metadata: [Swift.String : (any Swift.CustomStringConvertible & Swift.Sendable)?]? = nil, file: Swift.String = #file, function: Swift.String = #function, line: Swift.Int = #line)
   #endif
   @objc deinit
+}
+public enum BrivoPassState : Swift.Codable, Swift.Equatable {
+  case active
+  case suspended
+  case ssoRequired
+  case unknown(Swift.String)
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+  public static func == (a: BrivoCore.BrivoPassState, b: BrivoCore.BrivoPassState) -> Swift.Bool
 }
 @objc public class BrivoResult : ObjectiveC.NSObject {
   public var accessPointCommunicationState: BrivoCore.AccessPointCommunicationState
@@ -230,6 +244,10 @@ public class BrivoLogger<TagType> : @unchecked Swift.Sendable where TagType : Sw
 public typealias LoggingMonitor = BrivoCore.LoggerOutput
 extension BrivoCore.BrivoSDK {
   public func addLoggingMonitor(_ loggingMonitor: any BrivoCore.LoggerOutput)
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func addLoggingMonitor(_ loggingMonitor: any BrivoCore.LoggerOutput, queue: Dispatch.DispatchQueue?)
+  #endif
+  public func removeLoggingMonitor(_ loggingMonitor: any BrivoCore.LoggerOutput)
 }
 public enum Region : Swift.Int {
   case us
@@ -349,10 +367,15 @@ public typealias CancellationClosure = @Sendable (Swift.Bool) -> Swift.Void
 @objc @_inheritsConvenienceInitializers public class CancellationSignal : ObjectiveC.NSObject {
   public var isCancelled: Swift.Bool {
     get
+    @available(*, deprecated, message: "Use cancel() instead; a signal cannot be un-cancelled.")
     set
   }
+  public func cancel()
+  public func onCancel(_ action: @escaping @Sendable () -> Swift.Void)
+  @available(*, deprecated, message: "Never called for a signal that is already cancelled; use onCancel(_:) instead.")
   @discardableResult
   public func appendToStateChanged(stateChanged: @escaping BrivoCore.CancellationClosure) -> Swift.Int
+  @available(*, deprecated, message: "onCancel(_:) actions are never removed; make them safe to run after the work ends, such as cancelling its Task.")
   public func remove(at index: Swift.Int)
   @objc override dynamic public init()
   @objc deinit
@@ -363,6 +386,7 @@ public class ConsoleOutput : BrivoCore.LoggerOutput {
   #if compiler(>=5.3) && $NonescapableTypes
   public func sendLog(subsystem: Swift.String, level: BrivoCore.SDKLogLevel, message: Swift.String, tag: Swift.String?, metadata: [Swift.String : (any Swift.CustomStringConvertible & Swift.Sendable)?]?, file: Swift.String, function: Swift.String, line: Swift.Int)
   #endif
+  public typealias ID = Swift.ObjectIdentifier
   @objc deinit
 }
 public enum Constants {
@@ -453,6 +477,16 @@ public protocol IBrivoSDK {
   func getBrivoConfiguration() throws -> BrivoCore.BrivoSDKConfiguration
   func getDeviceId() -> Swift.String
   func addLoggingMonitor(_ monitor: any BrivoCore.LoggerOutput)
+  #if compiler(>=5.3) && $NonescapableTypes
+  func addLoggingMonitor(_ monitor: any BrivoCore.LoggerOutput, queue: Dispatch.DispatchQueue?)
+  #endif
+  func removeLoggingMonitor(_ monitor: any BrivoCore.LoggerOutput)
+}
+extension BrivoCore.IBrivoSDK {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func addLoggingMonitor(_ monitor: any BrivoCore.LoggerOutput, queue: Dispatch.DispatchQueue?)
+  #endif
+  public func removeLoggingMonitor(_ monitor: any BrivoCore.LoggerOutput)
 }
 public protocol INetworkMonitor {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -475,7 +509,7 @@ public protocol INetworkMonitor {
   #endif
   @objc deinit
 }
-public protocol LoggerOutput {
+public protocol LoggerOutput : Swift.Identifiable {
   var acceptedLogLevels: Swift.Set<BrivoCore.SDKLogLevel> { get }
   #if compiler(>=5.3) && $NonescapableTypes
   func sendLog(subsystem: Swift.String, level: BrivoCore.SDKLogLevel, message: Swift.String, tag: Swift.String?, metadata: [Swift.String : (any Swift.CustomStringConvertible & Swift.Sendable)?]?, file: Swift.String, function: Swift.String, line: Swift.Int)
@@ -495,6 +529,7 @@ public enum LoggerTagType : Swift.String, Swift.Hashable {
   case brivoHidOrigo
   case brivoNFC
   case brivoSDKBLEAllegion
+  case allegionNative
   case brivoDormakaba
   case brivoSalto
   #if compiler(>=5.3) && $NonescapableTypes
@@ -584,6 +619,17 @@ public struct NearbyDevice : Swift.Identifiable, Swift.CustomDebugStringConverti
   public func startMonitoring(completion: ((Swift.Bool) -> Swift.Void)?)
   #endif
   public func stopMonitoring()
+  @objc deinit
+}
+final public class ReadinessGate : Swift.Sendable {
+  public init(isOpen: Swift.Bool = false)
+  final public var isOpen: Swift.Bool {
+    get
+  }
+  final public func wait() async throws
+  final public func open()
+  final public func close()
+  final public func close(failingWaitersWith error: any Swift.Error)
   @objc deinit
 }
 public enum SDKLogLevel : Swift.String, Swift.Sendable {

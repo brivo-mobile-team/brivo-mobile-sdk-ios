@@ -10,6 +10,7 @@ import PackageDescription
 
 let package = Package(
     name: "BrivoMobileSDK",
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "BrivoMobileSDK",

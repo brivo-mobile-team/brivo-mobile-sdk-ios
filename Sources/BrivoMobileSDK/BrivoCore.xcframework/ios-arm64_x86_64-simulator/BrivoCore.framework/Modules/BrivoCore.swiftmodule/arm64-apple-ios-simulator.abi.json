@@ -242,6 +242,46 @@
             "moduleName": "BrivoCore"
           },
           {
+            "kind": "Var",
+            "name": "authenticating",
+            "printedName": "authenticating",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.AccessPointCommunicationState.Type) -> BrivoCore.AccessPointCommunicationState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AccessPointCommunicationState",
+                    "printedName": "BrivoCore.AccessPointCommunicationState",
+                    "usr": "s:9BrivoCore29AccessPointCommunicationStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.AccessPointCommunicationState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AccessPointCommunicationState",
+                        "printedName": "BrivoCore.AccessPointCommunicationState",
+                        "usr": "s:9BrivoCore29AccessPointCommunicationStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore29AccessPointCommunicationStateO14authenticatingyA2CmF",
+            "mangledName": "$s9BrivoCore29AccessPointCommunicationStateO14authenticatingyA2CmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -6375,6 +6415,77 @@
           },
           {
             "kind": "Function",
+            "name": "add",
+            "printedName": "add(monitor:queue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A6LoggerC3add7monitor5queueyAA0C6Output_p_So012OS_dispatch_F0CSgtF",
+            "mangledName": "$s9BrivoCore0A6LoggerC3add7monitor5queueyAA0C6Output_p_So012OS_dispatch_F0CSgtF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.RawRepresentable, τ_0_0 : Swift.Sendable, τ_0_0.RawValue == Swift.String>",
+            "sugared_genericSig": "<TagType where TagType : Swift.RawRepresentable, TagType : Swift.Sendable, TagType.RawValue == Swift.String>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "remove",
+            "printedName": "remove(monitor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A6LoggerC6remove7monitoryAA0C6Output_p_tF",
+            "mangledName": "$s9BrivoCore0A6LoggerC6remove7monitoryAA0C6Output_p_tF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.RawRepresentable, τ_0_0 : Swift.Sendable, τ_0_0.RawValue == Swift.String>",
+            "sugared_genericSig": "<TagType where TagType : Swift.RawRepresentable, TagType : Swift.Sendable, TagType.RawValue == Swift.String>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "error",
             "printedName": "error(_:tag:metadata:file:function:line:)",
             "children": [
@@ -6901,6 +7012,328 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "BrivoPassState",
+        "printedName": "BrivoPassState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "active",
+            "printedName": "active",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.BrivoPassState.Type) -> BrivoCore.BrivoPassState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoPassState",
+                    "printedName": "BrivoCore.BrivoPassState",
+                    "usr": "s:9BrivoCore0A9PassStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.BrivoPassState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoPassState",
+                        "printedName": "BrivoCore.BrivoPassState",
+                        "usr": "s:9BrivoCore0A9PassStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore0A9PassStateO6activeyA2CmF",
+            "mangledName": "$s9BrivoCore0A9PassStateO6activeyA2CmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "suspended",
+            "printedName": "suspended",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.BrivoPassState.Type) -> BrivoCore.BrivoPassState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoPassState",
+                    "printedName": "BrivoCore.BrivoPassState",
+                    "usr": "s:9BrivoCore0A9PassStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.BrivoPassState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoPassState",
+                        "printedName": "BrivoCore.BrivoPassState",
+                        "usr": "s:9BrivoCore0A9PassStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore0A9PassStateO9suspendedyA2CmF",
+            "mangledName": "$s9BrivoCore0A9PassStateO9suspendedyA2CmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoRequired",
+            "printedName": "ssoRequired",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.BrivoPassState.Type) -> BrivoCore.BrivoPassState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoPassState",
+                    "printedName": "BrivoCore.BrivoPassState",
+                    "usr": "s:9BrivoCore0A9PassStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.BrivoPassState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoPassState",
+                        "printedName": "BrivoCore.BrivoPassState",
+                        "usr": "s:9BrivoCore0A9PassStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore0A9PassStateO11ssoRequiredyA2CmF",
+            "mangledName": "$s9BrivoCore0A9PassStateO11ssoRequiredyA2CmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unknown",
+            "printedName": "unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.BrivoPassState.Type) -> (Swift.String) -> BrivoCore.BrivoPassState",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> BrivoCore.BrivoPassState",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoPassState",
+                        "printedName": "BrivoCore.BrivoPassState",
+                        "usr": "s:9BrivoCore0A9PassStateO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.BrivoPassState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoPassState",
+                        "printedName": "BrivoCore.BrivoPassState",
+                        "usr": "s:9BrivoCore0A9PassStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore0A9PassStateO7unknownyACSScACmF",
+            "mangledName": "$s9BrivoCore0A9PassStateO7unknownyACSScACmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoPassState",
+                "printedName": "BrivoCore.BrivoPassState",
+                "usr": "s:9BrivoCore0A9PassStateO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BrivoCore0A9PassStateO4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s9BrivoCore0A9PassStateO4fromACs7Decoder_p_tKcfc",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A9PassStateO6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s9BrivoCore0A9PassStateO6encode2toys7Encoder_p_tKF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoPassState",
+                "printedName": "BrivoCore.BrivoPassState",
+                "usr": "s:9BrivoCore0A9PassStateO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoPassState",
+                "printedName": "BrivoCore.BrivoPassState",
+                "usr": "s:9BrivoCore0A9PassStateO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A9PassStateO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s9BrivoCore0A9PassStateO2eeoiySbAC_ACtFZ",
+            "moduleName": "BrivoCore",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9BrivoCore0A9PassStateO",
+        "mangledName": "$s9BrivoCore0A9PassStateO",
+        "moduleName": "BrivoCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           }
         ]
       },
@@ -7758,6 +8191,74 @@
             "declKind": "Func",
             "usr": "s:9BrivoCore0A3SDKC17addLoggingMonitoryyAA12LoggerOutput_pF",
             "mangledName": "$s9BrivoCore0A3SDKC17addLoggingMonitoryyAA12LoggerOutput_pF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addLoggingMonitor",
+            "printedName": "addLoggingMonitor(_:queue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A3SDKC17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_G0CSgtF",
+            "mangledName": "$s9BrivoCore0A3SDKC17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_G0CSgtF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeLoggingMonitor",
+            "printedName": "removeLoggingMonitor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore0A3SDKC20removeLoggingMonitoryyAA12LoggerOutput_pF",
+            "mangledName": "$s9BrivoCore0A3SDKC20removeLoggingMonitoryyAA12LoggerOutput_pF",
             "moduleName": "BrivoCore",
             "declAttributes": [
               "AccessControl"
@@ -11005,11 +11506,9 @@
             "mangledName": "$s9BrivoCore18CancellationSignalC11isCancelledSbvp",
             "moduleName": "BrivoCore",
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -11027,7 +11526,6 @@
                 "usr": "s:9BrivoCore18CancellationSignalC11isCancelledSbvg",
                 "mangledName": "$s9BrivoCore18CancellationSignalC11isCancelledSbvg",
                 "moduleName": "BrivoCore",
-                "implicit": true,
                 "accessorKind": "get"
               },
               {
@@ -11051,7 +11549,10 @@
                 "usr": "s:9BrivoCore18CancellationSignalC11isCancelledSbvs",
                 "mangledName": "$s9BrivoCore18CancellationSignalC11isCancelledSbvs",
                 "moduleName": "BrivoCore",
-                "implicit": true,
+                "deprecated": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "set"
               },
               {
@@ -11069,10 +11570,73 @@
                 "usr": "s:9BrivoCore18CancellationSignalC11isCancelledSbvM",
                 "mangledName": "$s9BrivoCore18CancellationSignalC11isCancelledSbvM",
                 "moduleName": "BrivoCore",
+                "deprecated": true,
                 "implicit": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "_modify"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "cancel",
+            "printedName": "cancel()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore18CancellationSignalC6cancelyyF",
+            "mangledName": "$s9BrivoCore18CancellationSignalC6cancelyyF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onCancel",
+            "printedName": "onCancel(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore18CancellationSignalC8onCancelyyyyYbcF",
+            "mangledName": "$s9BrivoCore18CancellationSignalC8onCancelyyyyYbcF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -11108,9 +11672,12 @@
             "usr": "s:9BrivoCore18CancellationSignalC20appendToStateChanged05stateH0SiySbYbc_tF",
             "mangledName": "$s9BrivoCore18CancellationSignalC20appendToStateChanged05stateH0SiySbYbc_tF",
             "moduleName": "BrivoCore",
+            "deprecated": true,
             "declAttributes": [
               "AccessControl",
-              "DiscardableResult"
+              "DiscardableResult",
+              "Available",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -11135,8 +11702,11 @@
             "usr": "s:9BrivoCore18CancellationSignalC6remove2atySi_tF",
             "mangledName": "$s9BrivoCore18CancellationSignalC6remove2atySi_tF",
             "moduleName": "BrivoCore",
+            "deprecated": true,
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "Available",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -11173,6 +11743,7 @@
         "moduleName": "BrivoCore",
         "declAttributes": [
           "AccessControl",
+          "RawDocComment",
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -11536,6 +12107,28 @@
             "printedName": "LoggerOutput",
             "usr": "s:9BrivoCore12LoggerOutputP",
             "mangledName": "$s9BrivoCore12LoggerOutputP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Identifiable",
+            "printedName": "Identifiable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ID",
+                "printedName": "ID",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ObjectIdentifier",
+                    "printedName": "Swift.ObjectIdentifier",
+                    "usr": "s:SO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12IdentifiableP",
+            "mangledName": "$ss12IdentifiableP"
           }
         ]
       },
@@ -13477,6 +14070,154 @@
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addLoggingMonitor",
+            "printedName": "addLoggingMonitor(_:queue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore9IBrivoSDKP17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_H0CSgtF",
+            "mangledName": "$s9BrivoCore9IBrivoSDKP17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_H0CSgtF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : BrivoCore.IBrivoSDK>",
+            "sugared_genericSig": "<Self where Self : BrivoCore.IBrivoSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeLoggingMonitor",
+            "printedName": "removeLoggingMonitor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore9IBrivoSDKP20removeLoggingMonitoryyAA12LoggerOutput_pF",
+            "mangledName": "$s9BrivoCore9IBrivoSDKP20removeLoggingMonitoryyAA12LoggerOutput_pF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : BrivoCore.IBrivoSDK>",
+            "sugared_genericSig": "<Self where Self : BrivoCore.IBrivoSDK>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addLoggingMonitor",
+            "printedName": "addLoggingMonitor(_:queue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore9IBrivoSDKPAAE17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_H0CSgtF",
+            "mangledName": "$s9BrivoCore9IBrivoSDKPAAE17addLoggingMonitor_5queueyAA12LoggerOutput_p_So012OS_dispatch_H0CSgtF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : BrivoCore.IBrivoSDK>",
+            "sugared_genericSig": "<Self where Self : BrivoCore.IBrivoSDK>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeLoggingMonitor",
+            "printedName": "removeLoggingMonitor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LoggerOutput",
+                "printedName": "any BrivoCore.LoggerOutput",
+                "usr": "s:9BrivoCore12LoggerOutputP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore9IBrivoSDKPAAE20removeLoggingMonitoryyAA12LoggerOutput_pF",
+            "mangledName": "$s9BrivoCore9IBrivoSDKPAAE20removeLoggingMonitoryyAA12LoggerOutput_pF",
+            "moduleName": "BrivoCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : BrivoCore.IBrivoSDK>",
+            "sugared_genericSig": "<Self where Self : BrivoCore.IBrivoSDK>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Protocol",
@@ -14047,6 +14788,8 @@
         "usr": "s:9BrivoCore12LoggerOutputP",
         "mangledName": "$s9BrivoCore12LoggerOutputP",
         "moduleName": "BrivoCore",
+        "genericSig": "<τ_0_0 : Swift.Identifiable>",
+        "sugared_genericSig": "<Self : Swift.Identifiable>",
         "declAttributes": [
           "AccessControl"
         ],
@@ -14064,6 +14807,13 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Identifiable",
+            "printedName": "Identifiable",
+            "usr": "s:s12IdentifiableP",
+            "mangledName": "$ss12IdentifiableP"
           }
         ]
       },
@@ -14552,6 +15302,46 @@
             "usr": "s:9BrivoCore13LoggerTagTypeO19brivoSDKBLEAllegionyA2CmF",
             "mangledName": "$s9BrivoCore13LoggerTagTypeO19brivoSDKBLEAllegionyA2CmF",
             "moduleName": "BrivoCore"
+          },
+          {
+            "kind": "Var",
+            "name": "allegionNative",
+            "printedName": "allegionNative",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoCore.LoggerTagType.Type) -> BrivoCore.LoggerTagType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LoggerTagType",
+                    "printedName": "BrivoCore.LoggerTagType",
+                    "usr": "s:9BrivoCore13LoggerTagTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoCore.LoggerTagType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LoggerTagType",
+                        "printedName": "BrivoCore.LoggerTagType",
+                        "usr": "s:9BrivoCore13LoggerTagTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9BrivoCore13LoggerTagTypeO14allegionNativeyA2CmF",
+            "mangledName": "$s9BrivoCore13LoggerTagTypeO14allegionNativeyA2CmF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -16894,6 +17684,227 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "ReadinessGate",
+        "printedName": "ReadinessGate",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(isOpen:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReadinessGate",
+                "printedName": "BrivoCore.ReadinessGate",
+                "usr": "s:9BrivoCore13ReadinessGateC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9BrivoCore13ReadinessGateC6isOpenACSb_tcfc",
+            "mangledName": "$s9BrivoCore13ReadinessGateC6isOpenACSb_tcfc",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "isOpen",
+            "printedName": "isOpen",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9BrivoCore13ReadinessGateC6isOpenSbvp",
+            "mangledName": "$s9BrivoCore13ReadinessGateC6isOpenSbvp",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9BrivoCore13ReadinessGateC6isOpenSbvg",
+                "mangledName": "$s9BrivoCore13ReadinessGateC6isOpenSbvg",
+                "moduleName": "BrivoCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "wait",
+            "printedName": "wait()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore13ReadinessGateC4waityyYaKF",
+            "mangledName": "$s9BrivoCore13ReadinessGateC4waityyYaKF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "open",
+            "printedName": "open()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore13ReadinessGateC4openyyF",
+            "mangledName": "$s9BrivoCore13ReadinessGateC4openyyF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "close",
+            "printedName": "close()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore13ReadinessGateC5closeyyF",
+            "mangledName": "$s9BrivoCore13ReadinessGateC5closeyyF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "close",
+            "printedName": "close(failingWaitersWith:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9BrivoCore13ReadinessGateC5close18failingWaitersWithys5Error_p_tF",
+            "mangledName": "$s9BrivoCore13ReadinessGateC5close18failingWaitersWithys5Error_p_tF",
+            "moduleName": "BrivoCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:9BrivoCore13ReadinessGateC",
+        "mangledName": "$s9BrivoCore13ReadinessGateC",
+        "moduleName": "BrivoCore",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "SDKLogLevel",
         "printedName": "SDKLogLevel",
         "children": [
@@ -18257,7 +19268,8 @@
         "genericSig": "<τ_0_0 : AnyObject>",
         "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -19157,504 +20169,546 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 263,
       "length": 10,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 283,
       "length": 13,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 306,
       "length": 7,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 323,
       "length": 6,
       "value": "4"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 339,
       "length": 18,
       "value": "5"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/AccessPointPath.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "kind": "IntegerLiteral",
+      "offset": 557,
+      "length": 14,
+      "value": "6"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/AccessPointPath.swift",
       "kind": "BooleanLiteral",
       "offset": 427,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/AsyncCurrentValueSubject.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncCurrentValueSubject.swift",
       "kind": "Dictionary",
       "offset": 381,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
       "kind": "IntegerLiteral",
       "offset": 1885,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
       "kind": "IntegerLiteral",
       "offset": 1919,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1393,
+      "offset": 1489,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1453,
+      "offset": 1549,
       "length": 2,
-      "value": "10"
+      "value": "25"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1172,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1223,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1277,
       "length": 2,
       "value": "22"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockConfigRequestBody.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockConfigRequestBody.swift",
       "kind": "BooleanLiteral",
       "offset": 582,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockUserRecord.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockUserRecord.swift",
       "kind": "IntegerLiteral",
       "offset": 265,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2742,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2797,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2859,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2920,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2976,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3037,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 309,
       "length": 9,
       "value": "\"context\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 381,
       "length": 27,
       "value": "\"accessPointAdditionalInfo\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 1036,
       "length": 19,
       "value": "\"Empty Description\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "BooleanLiteral",
       "offset": 394,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "Array",
-      "offset": 741,
+      "offset": 792,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "kind": "Array",
+      "offset": 844,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "StringLiteral",
-      "offset": 1092,
+      "offset": 927,
       "length": 18,
       "value": "\"com.brivo.logger\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "StringLiteral",
-      "offset": 1177,
+      "offset": 1012,
       "length": 24,
       "value": "\"com.brivo.logger.state\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "BooleanLiteral",
       "offset": 664,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 985,
       "length": 19,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 1,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1028,
       "length": 67,
       "value": "\"(accessPointCommunicationState: \""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1093,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1174,
       "length": 39,
       "value": "\" accessPointPath: \""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1211,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1282,
       "length": 19,
       "value": "\" error: \""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1299,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1335,
       "length": 49,
       "value": "\" engagedReaderCommand: \""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1382,
       "length": 1,
       "value": "\")\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 209,
       "length": 2,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4643,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4791,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4931,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 5072,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 5205,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1376,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1436,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
       "kind": "StringLiteral",
       "offset": 606,
       "length": 14,
       "value": "\"access_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
       "kind": "StringLiteral",
       "offset": 649,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
-      "kind": "Array",
-      "offset": 334,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
       "kind": "BooleanLiteral",
-      "offset": 368,
+      "offset": 521,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
+      "kind": "Array",
+      "offset": 574,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 261,
       "length": 12,
       "value": "\"KEY_PASSES\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 320,
       "length": 15,
       "value": "\"KEY_PASSES_EU\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 382,
       "length": 15,
       "value": "\"KEY_DEVICE_ID\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 457,
       "length": 21,
       "value": "\"com.brivo.MobileSDK\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/ControlLockUtils.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ControlLockUtils.swift",
       "kind": "Array",
       "offset": 329,
       "length": 18,
       "value": "[\"BE467\", \"FE410\"]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "Dictionary",
       "offset": 373,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "StringLiteral",
       "offset": 422,
       "length": 28,
       "value": "\"com.brivo.deviceCacheQueue\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "Dictionary",
       "offset": 539,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 211,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 233,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 255,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 280,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 302,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 331,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 354,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 374,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 399,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 418,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/SafeContinuation.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/LoggerWrapper.swift",
+      "kind": "StringLiteral",
+      "offset": 620,
+      "length": 17,
+      "value": "\"ALLEGION_NATIVE\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "kind": "BooleanLiteral",
+      "offset": 278,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "kind": "Dictionary",
+      "offset": 352,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "kind": "BooleanLiteral",
+      "offset": 544,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/SafeContinuation.swift",
       "kind": "BooleanLiteral",
       "offset": 323,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoCore\/BrivoCore\/Utils\/Task+Timeout.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Task+Timeout.swift",
       "kind": "BooleanLiteral",
       "offset": 3648,
       "length": 4,

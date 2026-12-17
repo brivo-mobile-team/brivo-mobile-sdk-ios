@@ -1128,6 +1128,117 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "transportError",
+            "printedName": "transportError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URLError?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URLError",
+                    "printedName": "Foundation.URLError",
+                    "usr": "s:10Foundation8URLErrorV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvp",
+            "mangledName": "$s16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvp",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URLError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URLError",
+                        "printedName": "Foundation.URLError",
+                        "usr": "s:10Foundation8URLErrorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvg",
+                "mangledName": "$s16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvg",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URLError?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URLError",
+                        "printedName": "Foundation.URLError",
+                        "usr": "s:10Foundation8URLErrorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvs",
+                "mangledName": "$s16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvs",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvM",
+                "mangledName": "$s16BrivoNetworkCore0A19OnAirResponseStatusC14transportError10Foundation8URLErrorVSgvM",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(statusCode:error:)",
@@ -1790,12 +1901,9 @@
             "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC20onRefreshTokenFailedy0aC00A5ErrorCSgcSgvp",
             "moduleName": "BrivoNetworkCore",
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -1841,7 +1949,6 @@
                 "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC20onRefreshTokenFailedy0aC00A5ErrorCSgcSgvg",
                 "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC20onRefreshTokenFailedy0aC00A5ErrorCSgcSgvg",
                 "moduleName": "BrivoNetworkCore",
-                "implicit": true,
                 "accessorKind": "get"
               },
               {
@@ -1893,7 +2000,6 @@
                 "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC20onRefreshTokenFailedy0aC00A5ErrorCSgcSgvs",
                 "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC20onRefreshTokenFailedy0aC00A5ErrorCSgcSgvs",
                 "moduleName": "BrivoNetworkCore",
-                "implicit": true,
                 "accessorKind": "set"
               },
               {
@@ -2075,6 +2181,52 @@
             "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC14performRequest11requestInfo10completionyAA0dH0C_yAA0A13OnAirResponseVSg_0aC00A6TokensCSgtcSgtF",
             "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC14performRequest11requestInfo10completionyAA0dH0C_yAA0A13OnAirResponseVSg_0aC00A6TokensCSgtcSgtF",
             "moduleName": "BrivoNetworkCore",
+            "deprecated": true,
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "Available",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "performRequest",
+            "printedName": "performRequest(_:isolation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ResponseWithTokens",
+                "printedName": "BrivoNetworkCore.ResponseWithTokens",
+                "usr": "s:16BrivoNetworkCore18ResponseWithTokensV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSRequestInfo",
+                "printedName": "BrivoNetworkCore.HTTPSRequestInfo",
+                "usr": "s:16BrivoNetworkCore16HTTPSRequestInfoC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any _Concurrency.Actor)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Actor",
+                    "printedName": "any _Concurrency.Actor",
+                    "usr": "s:ScA"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC14performRequest_9isolationAA18ResponseWithTokensVAA0D4InfoC_ScA_pSgYitYaF",
+            "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC14performRequest_9isolationAA18ResponseWithTokensVAA0D4InfoC_ScA_pSgYitYaF",
+            "moduleName": "BrivoNetworkCore",
             "isOpen": true,
             "declAttributes": [
               "AccessControl",
@@ -2098,7 +2250,8 @@
             "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC6cancelyyF",
             "moduleName": "BrivoNetworkCore",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -2234,9 +2387,56 @@
             "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC12refreshToken6tokens09onRefreshF12Successfully0hiF6Failedy0aC00A6TokensCSg_yAKcSgyAH0A5ErrorCSgcSgtF",
             "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC12refreshToken6tokens09onRefreshF12Successfully0hiF6Failedy0aC00A6TokensCSg_yAKcSgyAH0A5ErrorCSgcSgtF",
             "moduleName": "BrivoNetworkCore",
+            "deprecated": true,
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "Available",
+              "RawDocComment"
             ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "refreshToken",
+            "printedName": "refreshToken(_:isolation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoTokens",
+                "printedName": "BrivoCore.BrivoTokens",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoTokens"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoTokens",
+                "printedName": "BrivoCore.BrivoTokens",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoTokens"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any _Concurrency.Actor)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Actor",
+                    "printedName": "any _Concurrency.Actor",
+                    "usr": "s:ScA"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore0A12HTTPSRequestC12refreshToken_9isolation0aC00A6TokensCAH_ScA_pSgYitYaAF0A5ErrorCYKF",
+            "mangledName": "$s16BrivoNetworkCore0A12HTTPSRequestC12refreshToken_9isolation0aC00A6TokensCAH_ScA_pSgYitYaAF0A5ErrorCYKF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
             "funcSelfKind": "NonMutating"
           },
           {
@@ -2784,7 +2984,90 @@
             "declKind": "EnumElement",
             "usr": "s:16BrivoNetworkCore0abC8EndPointO4passyA2CmF",
             "mangledName": "$s16BrivoNetworkCore0abC8EndPointO4passyA2CmF",
-            "moduleName": "BrivoNetworkCore"
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoDetails",
+            "printedName": "ssoDetails",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.BrivoNetworkCoreEndPoint.Type) -> BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoNetworkCoreEndPoint",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                    "usr": "s:16BrivoNetworkCore0abC8EndPointO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoNetworkCoreEndPoint",
+                        "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                        "usr": "s:16BrivoNetworkCore0abC8EndPointO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore0abC8EndPointO10ssoDetailsyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore0abC8EndPointO10ssoDetailsyA2CmF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoAuth",
+            "printedName": "ssoAuth",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.BrivoNetworkCoreEndPoint.Type) -> BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoNetworkCoreEndPoint",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                    "usr": "s:16BrivoNetworkCore0abC8EndPointO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoNetworkCoreEndPoint",
+                        "printedName": "BrivoNetworkCore.BrivoNetworkCoreEndPoint",
+                        "usr": "s:16BrivoNetworkCore0abC8EndPointO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore0abC8EndPointO7ssoAuthyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore0abC8EndPointO7ssoAuthyA2CmF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -5390,6 +5673,80 @@
           },
           {
             "kind": "Var",
+            "name": "connectionId",
+            "printedName": "connectionId",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.BrivoNetworkCoreQueryParameter.Type) -> BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoNetworkCoreQueryParameter",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                    "usr": "s:16BrivoNetworkCore0abC14QueryParameterO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoNetworkCoreQueryParameter",
+                        "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                        "usr": "s:16BrivoNetworkCore0abC14QueryParameterO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore0abC14QueryParameterO12connectionIdyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore0abC14QueryParameterO12connectionIdyA2CmF",
+            "moduleName": "BrivoNetworkCore"
+          },
+          {
+            "kind": "Var",
+            "name": "passId",
+            "printedName": "passId",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.BrivoNetworkCoreQueryParameter.Type) -> BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoNetworkCoreQueryParameter",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                    "usr": "s:16BrivoNetworkCore0abC14QueryParameterO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoNetworkCoreQueryParameter",
+                        "printedName": "BrivoNetworkCore.BrivoNetworkCoreQueryParameter",
+                        "usr": "s:16BrivoNetworkCore0abC14QueryParameterO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore0abC14QueryParameterO6passIdyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore0abC14QueryParameterO6passIdyA2CmF",
+            "moduleName": "BrivoNetworkCore"
+          },
+          {
+            "kind": "Var",
             "name": "grantType",
             "printedName": "grantType",
             "children": [
@@ -6385,6 +6742,194 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoAuthenticationCancelled",
+            "printedName": "ssoAuthenticationCancelled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO26ssoAuthenticationCancelledSivpZ",
+            "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO26ssoAuthenticationCancelledSivpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO26ssoAuthenticationCancelledSivgZ",
+                "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO26ssoAuthenticationCancelledSivgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoAuthenticationFailed",
+            "printedName": "ssoAuthenticationFailed",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO23ssoAuthenticationFailedSivpZ",
+            "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO23ssoAuthenticationFailedSivpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO23ssoAuthenticationFailedSivgZ",
+                "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO23ssoAuthenticationFailedSivgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoInvalidConnectionId",
+            "printedName": "ssoInvalidConnectionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO22ssoInvalidConnectionIdSivpZ",
+            "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO22ssoInvalidConnectionIdSivpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO22ssoInvalidConnectionIdSivgZ",
+                "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO22ssoInvalidConnectionIdSivgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoInvalidPassId",
+            "printedName": "ssoInvalidPassId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO16ssoInvalidPassIdSivpZ",
+            "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO16ssoInvalidPassIdSivpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A20OnAirErrorStatusCodeO16ssoInvalidPassIdSivgZ",
+                "mangledName": "$s16BrivoNetworkCore0A20OnAirErrorStatusCodeO16ssoInvalidPassIdSivgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Enum",
@@ -6978,6 +7523,188 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "ssoAuthenticationCancelledError",
+            "printedName": "ssoAuthenticationCancelledError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoError",
+                "printedName": "BrivoCore.BrivoError",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC31ssoAuthenticationCancelledError0aC00aJ0CvpZ",
+            "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC31ssoAuthenticationCancelledError0aC00aJ0CvpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoError",
+                    "printedName": "BrivoCore.BrivoError",
+                    "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC31ssoAuthenticationCancelledError0aC00aJ0CvgZ",
+                "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC31ssoAuthenticationCancelledError0aC00aJ0CvgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoInvalidConnectionIdError",
+            "printedName": "ssoInvalidConnectionIdError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoError",
+                "printedName": "BrivoCore.BrivoError",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC27ssoInvalidConnectionIdError0aC00aK0CvpZ",
+            "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC27ssoInvalidConnectionIdError0aC00aK0CvpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoError",
+                    "printedName": "BrivoCore.BrivoError",
+                    "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC27ssoInvalidConnectionIdError0aC00aK0CvgZ",
+                "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC27ssoInvalidConnectionIdError0aC00aK0CvgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ssoInvalidPassIdError",
+            "printedName": "ssoInvalidPassIdError",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoError",
+                "printedName": "BrivoCore.BrivoError",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC21ssoInvalidPassIdError0aC00aK0CvpZ",
+            "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC21ssoInvalidPassIdError0aC00aK0CvpZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoError",
+                    "printedName": "BrivoCore.BrivoError",
+                    "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC21ssoInvalidPassIdError0aC00aK0CvgZ",
+                "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC21ssoInvalidPassIdError0aC00aK0CvgZ",
+                "moduleName": "BrivoNetworkCore",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "ssoAuthenticationFailedError",
+            "printedName": "ssoAuthenticationFailedError(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "BrivoError",
+                "printedName": "BrivoCore.BrivoError",
+                "usr": "c:@M@BrivoCore@objc(cs)BrivoError"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore0A11OnAirErrorsC28ssoAuthenticationFailedErrory0aC00aJ0CSSFZ",
+            "mangledName": "$s16BrivoNetworkCore0A11OnAirErrorsC28ssoAuthenticationFailedErrory0aC00aJ0CSSFZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Function",
             "name": "brivoOnAirErrorWithDescription",
             "printedName": "brivoOnAirErrorWithDescription(_:)",
@@ -7165,6 +7892,50 @@
         "printedName": "BrivoCore",
         "declKind": "Import",
         "moduleName": "BrivoNetworkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "BrivoCore",
+        "printedName": "BrivoCore",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "BrivoCore",
+        "printedName": "BrivoCore",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -7654,10 +8425,56 @@
             "usr": "s:16BrivoNetworkCore12HTTPSRequestC14performRequest11requestInfo10completionyAA0dH0C_y10Foundation10URLRequestVSg_AI4DataVSgSiSgs5Error_pSgtcSgtF",
             "mangledName": "$s16BrivoNetworkCore12HTTPSRequestC14performRequest11requestInfo10completionyAA0dH0C_y10Foundation10URLRequestVSg_AI4DataVSgSiSgs5Error_pSgtcSgtF",
             "moduleName": "BrivoNetworkCore",
+            "deprecated": true,
+            "declAttributes": [
+              "AccessControl",
+              "Available",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "performRequest",
+            "printedName": "performRequest(_:isolation:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSResponse",
+                "printedName": "BrivoNetworkCore.HTTPSResponse",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSRequestInfo",
+                "printedName": "BrivoNetworkCore.HTTPSRequestInfo",
+                "usr": "s:16BrivoNetworkCore16HTTPSRequestInfoC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any _Concurrency.Actor)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Actor",
+                    "printedName": "any _Concurrency.Actor",
+                    "usr": "s:ScA"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore12HTTPSRequestC14performRequest_9isolationAA13HTTPSResponseVAA0D4InfoC_ScA_pSgYitYaAA0D7FailureOYKF",
+            "mangledName": "$s16BrivoNetworkCore12HTTPSRequestC14performRequest_9isolationAA13HTTPSResponseVAA0D4InfoC_ScA_pSgYitYaAA0D7FailureOYKF",
+            "moduleName": "BrivoNetworkCore",
             "declAttributes": [
               "AccessControl",
               "RawDocComment"
             ],
+            "throwing": true,
             "funcSelfKind": "NonMutating"
           },
           {
@@ -7702,6 +8519,240 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HTTPSRequestFailure",
+        "printedName": "HTTPSRequestFailure",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidURL",
+            "printedName": "invalidURL",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.HTTPSRequestFailure.Type) -> BrivoNetworkCore.HTTPSRequestFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HTTPSRequestFailure",
+                    "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                    "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.HTTPSRequestFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HTTPSRequestFailure",
+                        "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                        "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO10invalidURLyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore19HTTPSRequestFailureO10invalidURLyA2CmF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "transport",
+            "printedName": "transport",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.HTTPSRequestFailure.Type) -> (Foundation.NSError) -> BrivoNetworkCore.HTTPSRequestFailure",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.NSError) -> BrivoNetworkCore.HTTPSRequestFailure",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HTTPSRequestFailure",
+                        "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                        "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSError",
+                        "printedName": "Foundation.NSError",
+                        "usr": "c:objc(cs)NSError"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.HTTPSRequestFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HTTPSRequestFailure",
+                        "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                        "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO9transportyACSo7NSErrorCcACmF",
+            "mangledName": "$s16BrivoNetworkCore19HTTPSRequestFailureO9transportyACSo7NSErrorCcACmF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "noHTTPStatus",
+            "printedName": "noHTTPStatus",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BrivoNetworkCore.HTTPSRequestFailure.Type) -> BrivoNetworkCore.HTTPSRequestFailure",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HTTPSRequestFailure",
+                    "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                    "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BrivoNetworkCore.HTTPSRequestFailure.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HTTPSRequestFailure",
+                        "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                        "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO12noHTTPStatusyA2CmF",
+            "mangledName": "$s16BrivoNetworkCore19HTTPSRequestFailureO12noHTTPStatusyA2CmF",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSRequestFailure",
+                "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSRequestFailure",
+                "printedName": "BrivoNetworkCore.HTTPSRequestFailure",
+                "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s16BrivoNetworkCore19HTTPSRequestFailureO2eeoiySbAC_ACtFZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16BrivoNetworkCore19HTTPSRequestFailureO",
+        "mangledName": "$s16BrivoNetworkCore19HTTPSRequestFailureO",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -8314,7 +9365,8 @@
             "moduleName": "BrivoNetworkCore",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "hasStorage": true,
             "accessors": [
@@ -8538,6 +9590,473 @@
         "moduleName": "BrivoNetworkCore",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HTTPSResponse",
+        "printedName": "HTTPSResponse",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "statusCode",
+            "printedName": "statusCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore13HTTPSResponseV10statusCodeSivp",
+            "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV10statusCodeSivp",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV10statusCodeSivg",
+                "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV10statusCodeSivg",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "data",
+            "printedName": "data",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore13HTTPSResponseV4data10Foundation4DataVSgvp",
+            "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV4data10Foundation4DataVSgvp",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV4data10Foundation4DataVSgvg",
+                "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV4data10Foundation4DataVSgvg",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(statusCode:data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSResponse",
+                "printedName": "BrivoNetworkCore.HTTPSResponse",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16BrivoNetworkCore13HTTPSResponseV10statusCode4dataACSi_10Foundation4DataVSgtcfc",
+            "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV10statusCode4dataACSi_10Foundation4DataVSgtcfc",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSResponse",
+                "printedName": "BrivoNetworkCore.HTTPSResponse",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HTTPSResponse",
+                "printedName": "BrivoNetworkCore.HTTPSResponse",
+                "usr": "s:16BrivoNetworkCore13HTTPSResponseV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16BrivoNetworkCore13HTTPSResponseV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV2eeoiySbAC_ACtFZ",
+            "moduleName": "BrivoNetworkCore",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16BrivoNetworkCore13HTTPSResponseV",
+        "mangledName": "$s16BrivoNetworkCore13HTTPSResponseV",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "BrivoCore",
+        "printedName": "BrivoCore",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore"
+      },
+      {
+        "kind": "Import",
+        "name": "BrivoCore",
+        "printedName": "BrivoCore",
+        "declKind": "Import",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ResponseWithTokens",
+        "printedName": "ResponseWithTokens",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "response",
+            "printedName": "response",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BrivoNetworkCore.BrivoOnAirResponse?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoOnAirResponse",
+                    "printedName": "BrivoNetworkCore.BrivoOnAirResponse",
+                    "usr": "s:16BrivoNetworkCore0A13OnAirResponseV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore18ResponseWithTokensV8responseAA0a5OnAirD0VSgvp",
+            "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV8responseAA0a5OnAirD0VSgvp",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "BrivoNetworkCore.BrivoOnAirResponse?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoOnAirResponse",
+                        "printedName": "BrivoNetworkCore.BrivoOnAirResponse",
+                        "usr": "s:16BrivoNetworkCore0A13OnAirResponseV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore18ResponseWithTokensV8responseAA0a5OnAirD0VSgvg",
+                "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV8responseAA0a5OnAirD0VSgvg",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "brivoTokens",
+            "printedName": "brivoTokens",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BrivoCore.BrivoTokens?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoTokens",
+                    "printedName": "BrivoCore.BrivoTokens",
+                    "usr": "c:@M@BrivoCore@objc(cs)BrivoTokens"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16BrivoNetworkCore18ResponseWithTokensV05brivoF00aC00aF0CSgvp",
+            "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV05brivoF00aC00aF0CSgvp",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "BrivoCore.BrivoTokens?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "BrivoTokens",
+                        "printedName": "BrivoCore.BrivoTokens",
+                        "usr": "c:@M@BrivoCore@objc(cs)BrivoTokens"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16BrivoNetworkCore18ResponseWithTokensV05brivoF00aC00aF0CSgvg",
+                "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV05brivoF00aC00aF0CSgvg",
+                "moduleName": "BrivoNetworkCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(response:brivoTokens:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ResponseWithTokens",
+                "printedName": "BrivoNetworkCore.ResponseWithTokens",
+                "usr": "s:16BrivoNetworkCore18ResponseWithTokensV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BrivoNetworkCore.BrivoOnAirResponse?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoOnAirResponse",
+                    "printedName": "BrivoNetworkCore.BrivoOnAirResponse",
+                    "usr": "s:16BrivoNetworkCore0A13OnAirResponseV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "BrivoCore.BrivoTokens?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "BrivoTokens",
+                    "printedName": "BrivoCore.BrivoTokens",
+                    "usr": "c:@M@BrivoCore@objc(cs)BrivoTokens"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16BrivoNetworkCore18ResponseWithTokensV8response05brivoF0AcA0a5OnAirD0VSg_0aC00aF0CSgtcfc",
+            "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV8response05brivoF0AcA0a5OnAirD0VSg_0aC00aF0CSgtcfc",
+            "moduleName": "BrivoNetworkCore",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16BrivoNetworkCore18ResponseWithTokensV",
+        "mangledName": "$s16BrivoNetworkCore18ResponseWithTokensV",
+        "moduleName": "BrivoNetworkCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -9427,602 +10946,693 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 212,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 250,
       "length": 3,
       "value": "204"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 291,
       "length": 3,
       "value": "401"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 329,
       "length": 3,
       "value": "403"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 368,
       "length": 3,
       "value": "400"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 405,
       "length": 3,
       "value": "404"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 452,
       "length": 3,
       "value": "412"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 500,
       "length": 3,
       "value": "500"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 549,
       "length": 5,
       "value": "-1009"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 606,
       "length": 5,
       "value": "-1020"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/BrivoHTTPSRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 7510,
+      "offset": 3348,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 215,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 286,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 354,
       "length": 14,
       "value": "\"unauthorized\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 393,
       "length": 15,
       "value": "\"invalid_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 439,
       "length": 31,
       "value": "\"Brivo SDK storage is disabled\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 566,
       "length": 22,
       "value": "\"Invalid Bearer Token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 623,
       "length": 31,
       "value": "\"Expired Bearer Token provided\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 732,
       "length": 15,
       "value": "\"Authorization\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 784,
       "length": 14,
       "value": "\"Content-type\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 831,
       "length": 20,
       "value": "\"X-Endpoint-Version\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 919,
       "length": 13,
       "value": "\"oauth\/token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 949,
-      "length": 6,
-      "value": "\"pass\""
+      "offset": 1008,
+      "length": 9,
+      "value": "\"v2\/pass\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 973,
+      "offset": 1090,
+      "length": 18,
+      "value": "\"pass\/sso-details\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 1183,
+      "length": 17,
+      "value": "\"v1\/bmp-sso\/auth\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 1218,
       "length": 7,
       "value": "\"sites\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1010,
+      "offset": 1255,
       "length": 27,
       "value": "\"users\/credentials\/digital\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1062,
+      "offset": 1307,
       "length": 15,
       "value": "\"access-points\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1101,
+      "offset": 1346,
       "length": 14,
       "value": "\"control-lock\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1143,
+      "offset": 1388,
       "length": 23,
       "value": "\"administrators\/whoami\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1212,
+      "offset": 1457,
       "length": 22,
       "value": "\"unaffiliated\/devices\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1251,
+      "offset": 1496,
       "length": 10,
       "value": "\"users\/me\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1280,
+      "offset": 1525,
       "length": 8,
       "value": "\"access\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1309,
+      "offset": 1554,
       "length": 10,
       "value": "\"accesses\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1346,
+      "offset": 1591,
       "length": 17,
       "value": "\"reader-commands\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1384,
+      "offset": 1629,
       "length": 11,
       "value": "\"set_level\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1422,
+      "offset": 1667,
       "length": 17,
       "value": "\"\/engageAppToken\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1470,
+      "offset": 1715,
       "length": 21,
       "value": "\"resideo-integration\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2689,
+      "offset": 2934,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "Dictionary",
-      "offset": 3229,
+      "offset": 3474,
       "length": 36,
       "value": "[(\"Content-type\", \"application\/json\")]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3890,
+      "offset": 4154,
+      "length": 6,
+      "value": "\"pass\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4182,
       "length": 12,
       "value": "\"grant_type\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3925,
+      "offset": 4217,
       "length": 13,
       "value": "\"access_code\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3963,
+      "offset": 4255,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4000,
+      "offset": 4292,
       "length": 12,
       "value": "\"serial_num\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4037,
+      "offset": 4329,
       "length": 15,
       "value": "\"serial_number\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4080,
+      "offset": 4372,
       "length": 18,
       "value": "\"firmware_version\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4117,
+      "offset": 4409,
       "length": 9,
       "value": "\"user_id\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4401,
+      "offset": 4693,
       "length": 5,
       "value": "-3001"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4457,
+      "offset": 4749,
       "length": 5,
       "value": "-3002"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4509,
+      "offset": 4801,
       "length": 5,
       "value": "-3003"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4565,
+      "offset": 4857,
       "length": 5,
       "value": "-3004"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4615,
+      "offset": 4907,
       "length": 5,
       "value": "-3005"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4672,
+      "offset": 4964,
       "length": 5,
       "value": "-3006"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4731,
+      "offset": 5023,
       "length": 5,
       "value": "-3007"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4780,
+      "offset": 5072,
       "length": 5,
       "value": "-3008"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4833,
+      "offset": 5125,
       "length": 5,
       "value": "-3009"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4906,
+      "offset": 5198,
       "length": 5,
       "value": "-3010"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4942,
+      "offset": 5234,
       "length": 5,
       "value": "-3011"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 4992,
+      "offset": 5284,
       "length": 5,
       "value": "-3012"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 5045,
+      "offset": 5337,
       "length": 5,
       "value": "-3013"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5394,
+      "length": 5,
+      "value": "-3014"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5448,
+      "length": 5,
+      "value": "-3015"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5501,
+      "length": 5,
+      "value": "-3016"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5548,
+      "length": 5,
+      "value": "-3017"
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5164,
+      "offset": 5667,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5257,
+      "offset": 5760,
       "length": 21,
       "value": "\"Server call failed.\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5368,
+      "offset": 5871,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5470,
+      "offset": 5973,
       "length": 30,
       "value": "\"Authentication missing data.\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5586,
+      "offset": 6089,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5684,
+      "offset": 6187,
       "length": 26,
       "value": "\"Redeem pass missing data\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5802,
+      "offset": 6305,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5904,
+      "offset": 6407,
       "length": 35,
       "value": "\"SDK is set to not use SDK storage\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6023,
+      "offset": 6526,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6119,
+      "offset": 6622,
       "length": 24,
       "value": "\"Get sites missing data\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6234,
+      "offset": 6737,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6337,
+      "offset": 6840,
       "length": 32,
       "value": "\"Get access points missing data\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6462,
+      "offset": 6965,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6567,
+      "offset": 7070,
       "length": 34,
       "value": "\"Control Lock config missing data\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6678,
+      "offset": 7181,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6773,
+      "offset": 7276,
       "length": 23,
       "value": "\"Refresh token failed.\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6890,
+      "offset": 7393,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 6996,
+      "offset": 7499,
       "length": 29,
       "value": "\"Refresh already in progress\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7109,
+      "offset": 7612,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7205,
+      "offset": 7708,
       "length": 48,
       "value": "\"Access point not found in the provided passes.\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7340,
+      "offset": 7843,
       "length": 12,
       "value": "\"BrivoError\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 7439,
+      "offset": 7942,
       "length": 65,
       "value": "\"The pass for this access point is missing required credentials.\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/HTTPSRequest.swift",
-      "kind": "Array",
-      "offset": 1233,
-      "length": 2,
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8098,
+      "length": 12,
+      "value": "\"BrivoError\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8201,
+      "length": 47,
+      "value": "\"SSO authentication was cancelled by the user.\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8335,
+      "length": 12,
+      "value": "\"BrivoError\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8434,
+      "length": 35,
+      "value": "\"The SSO connection id is invalid.\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8550,
+      "length": 12,
+      "value": "\"BrivoError\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Utils\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 8643,
+      "length": 25,
+      "value": "\"The pass id is invalid.\""
+    },
+    {
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Services\/HTTPSRequest.swift",
+      "kind": "Dictionary",
+      "offset": 1391,
+      "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/HTTPSRequestInfo.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/HTTPSRequestInfo.swift",
       "kind": "IntegerLiteral",
-      "offset": 745,
+      "offset": 914,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
       "kind": "StringLiteral",
       "offset": 374,
       "length": 7,
       "value": "\"token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
       "kind": "StringLiteral",
       "offset": 410,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
       "kind": "StringLiteral",
       "offset": 455,
       "length": 16,
       "value": "\"firebase_token\""
     },
     {
-      "filePath": "\/Volumes\/workspace\/repository\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
+      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoNetworkCore\/BrivoNetworkCore\/Models\/SmartHomeTokens.swift",
       "kind": "StringLiteral",
       "offset": 497,
       "length": 12,
