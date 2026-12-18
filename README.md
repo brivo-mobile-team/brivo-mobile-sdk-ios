@@ -55,7 +55,7 @@ A typical lifecycle:
 You can read the SDK version at runtime:
 
 ```swift
-let version = BrivoSDK.sdkVersion   // e.g. "v3.9.0", or "Not available"
+let version = BrivoSDK.sdkVersion   // e.g. "v3.9.1", or "Not available"
 ```
 
 ---
@@ -69,7 +69,7 @@ The Brivo Mobile SDK ships as a Swift Package containing prebuilt `.xcframework`
 1. In Xcode, open **File ▸ Add Package Dependencies…**
 2. In the search field, enter the package URL:
    `https://github.com/brivo-mobile-team/brivo-mobile-sdk-ios.git`
-3. Choose the latest/desired version (e.g. **3.9.0**).
+3. Choose the latest/desired version (e.g. **3.9.1**).
 4. Select the **BrivoMobileSDK** product.
 
 ### Adding the package in a `Package.swift` manifest
@@ -78,7 +78,7 @@ The Brivo Mobile SDK ships as a Swift Package containing prebuilt `.xcframework`
 dependencies: [
     .package(
         url: "https://github.com/brivo-mobile-team/brivo-mobile-sdk-ios.git",
-        from: "3.9.0"
+        from: "3.9.1"
     )
 ],
 targets: [
@@ -228,7 +228,7 @@ BrivoSDK.instance.removeLoggingMonitor(monitor)
 
 ```swift
 let deviceId = BrivoSDK.instance.getDeviceId()   // stable per-install UUID (dashes stripped)
-let version  = BrivoSDK.sdkVersion               // "v3.9.0"
+let version  = BrivoSDK.sdkVersion               // "v3.9.1"
 ```
 
 `getDeviceId()` generates and persists a UUID on first call and returns the same value thereafter.
@@ -833,7 +833,7 @@ module-specific domain. These ranges are largely diagnostic — handle them gene
 
 ## 10. Keeping up to date & good practices
 
-- **Pin a version.** Depend on a specific release (e.g. `from: "3.9.0"`) rather than a branch, and
+- **Pin a version.** Depend on a specific release (e.g. `from: "3.9.1"`) rather than a branch, and
   bump deliberately. Read `BrivoSDK.sdkVersion` at runtime to confirm which version is shipping.
 - **Configure once, early.** Call `BrivoSDK.instance.configure(...)` at app launch before any
   OnAir/Access call. Calling SDK APIs before configuration throws

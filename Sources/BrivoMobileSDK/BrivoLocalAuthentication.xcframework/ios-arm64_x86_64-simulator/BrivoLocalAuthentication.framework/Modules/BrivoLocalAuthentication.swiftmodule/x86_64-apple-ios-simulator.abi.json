@@ -1395,175 +1395,175 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
       "kind": "IntegerLiteral",
       "offset": 590,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
       "kind": "BooleanLiteral",
       "offset": 616,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
       "kind": "BooleanLiteral",
       "offset": 645,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/AuthenticationPromptQueue.swift",
       "kind": "Array",
       "offset": 965,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 896,
       "length": 5,
       "value": "-4000"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 924,
       "length": 23,
       "value": "\"Authentication failed\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 1145,
       "length": 5,
       "value": "-4001"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 1173,
       "length": 47,
       "value": "\"Hardware unavailable for local authentication\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 1398,
       "length": 5,
       "value": "-4002"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 1426,
       "length": 33,
       "value": "\"Local authentication timed out.\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 1610,
       "length": 5,
       "value": "-4003"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 1638,
       "length": 49,
       "value": "\"Hardware doesn't exist for local authentication\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 1896,
       "length": 5,
       "value": "-4004"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 1924,
       "length": 39,
       "value": "\"A passcode isn’t set on the device.\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 2230,
       "length": 5,
       "value": "-4005"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 2258,
       "length": 42,
       "value": "\"Context not set for local authentication\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 2625,
       "length": 5,
       "value": "-4006"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 2653,
       "length": 45,
       "value": "\"Authentication was cancelled by application\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 2920,
       "length": 5,
       "value": "-4007"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 2948,
       "length": 55,
       "value": "\"Authentication failed because interaction is disabled\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 3249,
       "length": 5,
       "value": "-4008"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 3277,
       "length": 101,
       "value": "\"Biometry is now locked because of too many failed attempts. Passcode is required to unlock biometry\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "IntegerLiteral",
       "offset": 3568,
       "length": 5,
       "value": "-4009"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 3596,
       "length": 48,
       "value": "\"The user has no enrolled biometric identities.\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoLocalAuthentication\/BrivoLocalAuthentication\/BrivoLocalAuthenticationErrors.swift",
       "kind": "StringLiteral",
       "offset": 4038,
       "length": 34,

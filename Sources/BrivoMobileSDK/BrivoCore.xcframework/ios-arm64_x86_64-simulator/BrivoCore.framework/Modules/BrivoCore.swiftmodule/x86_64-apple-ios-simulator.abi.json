@@ -20169,546 +20169,546 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 263,
       "length": 10,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 283,
       "length": 13,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 306,
       "length": 7,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 323,
       "length": 6,
       "value": "4"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 339,
       "length": 18,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/AccessPointCommunicationState.swift",
       "kind": "IntegerLiteral",
       "offset": 557,
       "length": 14,
       "value": "6"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/AccessPointPath.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/AccessPointPath.swift",
       "kind": "BooleanLiteral",
       "offset": 427,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncCurrentValueSubject.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/AsyncCurrentValueSubject.swift",
       "kind": "Dictionary",
       "offset": 381,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
       "kind": "IntegerLiteral",
       "offset": 1885,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/AsyncThrowingStream+Timeout.swift",
       "kind": "IntegerLiteral",
       "offset": 1919,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1489,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEAllegionConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1549,
       "length": 2,
       "value": "25"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1172,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1223,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoBLEConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1277,
       "length": 2,
       "value": "22"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockConfigRequestBody.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockConfigRequestBody.swift",
       "kind": "BooleanLiteral",
       "offset": 582,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockUserRecord.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoControlLockUserRecord.swift",
       "kind": "IntegerLiteral",
       "offset": 265,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2742,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2797,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2859,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2920,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 2976,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoDormakabaConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 3037,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 309,
       "length": 9,
       "value": "\"context\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 381,
       "length": 27,
       "value": "\"accessPointAdditionalInfo\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/BrivoError.swift",
       "kind": "StringLiteral",
       "offset": 1036,
       "length": 19,
       "value": "\"Empty Description\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "BooleanLiteral",
       "offset": 394,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "Array",
       "offset": 792,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "Array",
       "offset": 844,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "StringLiteral",
       "offset": 927,
       "length": 18,
       "value": "\"com.brivo.logger\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/BrivoLogger.swift",
       "kind": "StringLiteral",
       "offset": 1012,
       "length": 24,
       "value": "\"com.brivo.logger.state\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "BooleanLiteral",
       "offset": 664,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 985,
       "length": 19,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 1,
       "value": "\"\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1028,
       "length": 67,
       "value": "\"(accessPointCommunicationState: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1093,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1174,
       "length": 39,
       "value": "\" accessPointPath: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1211,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1282,
       "length": 19,
       "value": "\" error: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1299,
       "length": 1,
       "value": "\",\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1335,
       "length": 49,
       "value": "\" engagedReaderCommand: \""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoResult.swift",
       "kind": "StringLiteral",
       "offset": 1382,
       "length": 1,
       "value": "\")\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 209,
       "length": 2,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4643,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4791,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4931,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 5072,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 5205,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1376,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/Configuration\/BrivoSDKHIDOrigoConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1436,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
       "kind": "StringLiteral",
       "offset": 606,
       "length": 14,
       "value": "\"access_token\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Models\/BrivoTokens.swift",
       "kind": "StringLiteral",
       "offset": 649,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
       "kind": "BooleanLiteral",
       "offset": 521,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/CancellationSignal.swift",
       "kind": "Array",
       "offset": 574,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 261,
       "length": 12,
       "value": "\"KEY_PASSES\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 320,
       "length": 15,
       "value": "\"KEY_PASSES_EU\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 382,
       "length": 15,
       "value": "\"KEY_DEVICE_ID\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Constants.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 457,
       "length": 21,
       "value": "\"com.brivo.MobileSDK\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ControlLockUtils.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/ControlLockUtils.swift",
       "kind": "Array",
       "offset": 329,
       "length": 18,
       "value": "[\"BE467\", \"FE410\"]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "Dictionary",
       "offset": 373,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "StringLiteral",
       "offset": 422,
       "length": 28,
       "value": "\"com.brivo.deviceCacheQueue\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/DeviceCache.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/DeviceCache.swift",
       "kind": "Dictionary",
       "offset": 539,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 211,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 233,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 255,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 280,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 302,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 331,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 354,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 374,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 399,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Enums\/DoorType.swift",
       "kind": "IntegerLiteral",
       "offset": 418,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Logger\/LoggerWrapper.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Logger\/LoggerWrapper.swift",
       "kind": "StringLiteral",
       "offset": 620,
       "length": 17,
       "value": "\"ALLEGION_NATIVE\""
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
       "kind": "BooleanLiteral",
       "offset": 278,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
       "kind": "Dictionary",
       "offset": 352,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/ReadinessGate.swift",
       "kind": "BooleanLiteral",
       "offset": 544,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/SafeContinuation.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/SafeContinuation.swift",
       "kind": "BooleanLiteral",
       "offset": 323,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/tmp\/claude-501\/s\/423894922017\/scratchpad\/sdk-3.9.0\/BrivoCore\/BrivoCore\/Utils\/Task+Timeout.swift",
+      "filePath": "\/Users\/catalindemian\/Workspace\/mobile-pass-plus-specs\/.worktrees\/sdk-ios-release-3.9.1\/BrivoCore\/BrivoCore\/Utils\/Task+Timeout.swift",
       "kind": "BooleanLiteral",
       "offset": 3648,
       "length": 4,

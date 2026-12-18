@@ -1,6 +1,6 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     '/tmp/claude-501/s/423894922017/scratchpad/sdk-3.9.0/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoCore.framework/BrivoCore'
+binary-path:     '/Users/catalindemian/Workspace/mobile-pass-plus-specs/.worktrees/sdk-ios-release-3.9.1/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoCore.framework/BrivoCore'
 relocations:
   - { offset: 0x50FEE, size: 0x8, addend: 0x0, symName: _BrivoCoreVersionString, symObjAddr: 0x0, symBinAddr: 0x2CF40, symSize: 0x0 }
   - { offset: 0x51025, size: 0x8, addend: 0x0, symName: _BrivoCoreVersionNumber, symObjAddr: 0x30, symBinAddr: 0x2CF70, symSize: 0x0 }
@@ -892,7 +892,7 @@ relocations:
   - { offset: 0x6AC4C, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore4JSONC9getObject_4fromxSgxm_10Foundation4DataVSgtSeRzlFZ', symObjAddr: 0x700, symBinAddr: 0x233C0, symSize: 0x210 }
   - { offset: 0x6AE49, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore12LoggerOutputPAAE8identitys11AnyHashableVvg', symObjAddr: 0x20, symBinAddr: 0x23660, symSize: 0x9A }
   - { offset: 0x6AE61, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore12LoggerOutputPAAE8identitys11AnyHashableVvg', symObjAddr: 0x20, symBinAddr: 0x23660, symSize: 0x9A }
-  - { offset: 0x6AF9A, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore13LoggerWrapperO6sharedAA0aC0CyAA0C7TagTypeOGvpZ', symObjAddr: 0xBE70, symBinAddr: 0x41D88, symSize: 0x0 }
+  - { offset: 0x6AF9A, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore13LoggerWrapperO6sharedAA0aC0CyAA0C7TagTypeOGvpZ', symObjAddr: 0xBFE8, symBinAddr: 0x41D88, symSize: 0x0 }
   - { offset: 0x6B398, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore13LoggerWrapperO6shared_WZ', symObjAddr: 0xA60, symBinAddr: 0x24160, symSize: 0x130 }
   - { offset: 0x6B4A5, size: 0x8, addend: 0x0, symName: '_$s9BrivoCore0A6LoggerC10processLog33_C530220CCEB980697828793A092166DELL5level7message3tag8metadata4file8function4lineyAA11SDKLogLevelO_SSxSgSDySSs23CustomStringConvertible_s8SendablepSgGSgS2SSitFSayAA0C6Output_pGSgyXEfU0_AA0C7TagTypeO_TG5TA', symObjAddr: 0x19F0, symBinAddr: 0x250F0, symSize: 0x20 }
   - { offset: 0x6B4B9, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1A70, symBinAddr: 0x25110, symSize: 0x20 }

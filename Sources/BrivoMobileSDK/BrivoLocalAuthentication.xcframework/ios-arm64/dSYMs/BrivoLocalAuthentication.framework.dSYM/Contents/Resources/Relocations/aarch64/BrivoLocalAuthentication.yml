@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/tmp/claude-501/s/423894922017/scratchpad/sdk-3.9.0/archive/derived/device/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoLocalAuthentication.framework/BrivoLocalAuthentication'
+binary-path:     '/Users/catalindemian/Workspace/mobile-pass-plus-specs/.worktrees/sdk-ios-release-3.9.1/archive/derived/device/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoLocalAuthentication.framework/BrivoLocalAuthentication'
 relocations:
   - { offset: 0x32291, size: 0x8, addend: 0x0, symName: _BrivoLocalAuthenticationVersionString, symObjAddr: 0x0, symBinAddr: 0xC300, symSize: 0x0 }
   - { offset: 0x322C8, size: 0x8, addend: 0x0, symName: _BrivoLocalAuthenticationVersionNumber, symObjAddr: 0x40, symBinAddr: 0xC340, symSize: 0x0 }

@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/tmp/claude-501/s/423894922017/scratchpad/sdk-3.9.0/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoNetworkCore.framework/BrivoNetworkCore'
+binary-path:     '/Users/catalindemian/Workspace/mobile-pass-plus-specs/.worktrees/sdk-ios-release-3.9.1/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoNetworkCore.framework/BrivoNetworkCore'
 relocations:
   - { offset: 0x29F59, size: 0x8, addend: 0x0, symName: _BrivoNetworkCoreVersionString, symObjAddr: 0x0, symBinAddr: 0x1AF70, symSize: 0x0 }
   - { offset: 0x29F90, size: 0x8, addend: 0x0, symName: _BrivoNetworkCoreVersionNumber, symObjAddr: 0x38, symBinAddr: 0x1AFA8, symSize: 0x0 }

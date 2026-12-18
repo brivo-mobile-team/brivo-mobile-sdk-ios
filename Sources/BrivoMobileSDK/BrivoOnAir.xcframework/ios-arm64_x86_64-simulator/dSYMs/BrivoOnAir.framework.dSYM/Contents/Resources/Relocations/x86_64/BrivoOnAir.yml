@@ -1,6 +1,6 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     '/tmp/claude-501/s/423894922017/scratchpad/sdk-3.9.0/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoOnAir.framework/BrivoOnAir'
+binary-path:     '/Users/catalindemian/Workspace/mobile-pass-plus-specs/.worktrees/sdk-ios-release-3.9.1/archive/derived/simulator/Build/Intermediates.noindex/ArchiveIntermediates/BrivoAccess-Distribution/InstallationBuildProductsLocation/Library/Frameworks/BrivoOnAir.framework/BrivoOnAir'
 relocations:
   - { offset: 0x71D46, size: 0x8, addend: 0x0, symName: _BrivoOnAirVersionString, symObjAddr: 0x0, symBinAddr: 0x66BB0, symSize: 0x0 }
   - { offset: 0x71D7D, size: 0x8, addend: 0x0, symName: _BrivoOnAirVersionNumber, symObjAddr: 0x30, symBinAddr: 0x66BE0, symSize: 0x0 }
